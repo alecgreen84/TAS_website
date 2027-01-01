@@ -4,7 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Automation Station — Smart Homes. Professionally Engineered.</title>
+<meta name="description" content="Design your own home, garden or office automation plan online for free, then get a quote from our team. Lighting, security, access, irrigation, climate and energy.">
+<meta name="theme-color" content="#1b1c1a">
+<link rel="canonical" href="https://theautomationstation.co.za/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:site_name" content="The Automation Station">
+<meta property="og:title" content="The Automation Station — Smart Homes. Professionally Engineered.">
+<meta property="og:description" content="Design your own home, garden or office automation plan online for free, then get a quote from our team. Lighting, security, access, irrigation, climate and energy.">
+<meta property="og:url" content="https://theautomationstation.co.za/">
+<meta property="og:image" content="https://theautomationstation.co.za/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -170,31 +185,6 @@ section.block.tight{padding:56px 0;}
 .price-pill.free{background:var(--olive-light);color:var(--olive-dark);border-color:#d7e2b0;}
 .price-pill.paid{background:#fdf1de;color:#93650f;border-color:#f0dca8;}
 
-/* AI teaser band */
-.ai-band{
-  background:linear-gradient(120deg,#1b1c1a,#2b2d26 60%,#3a3f2d);
-  color:var(--white);border-radius:24px;padding:52px 48px;
-  display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;
-}
-@media (max-width:820px){.ai-band{grid-template-columns:1fr;padding:36px 26px;}}
-.ai-band h2{font-size:1.9rem;font-weight:800;}
-.ai-band p{color:#d7d9cf;margin-top:14px;max-width:480px;}
-.ai-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
-.ai-tags span{background:rgba(156,175,58,.18);color:var(--olive);border:1px solid rgba(156,175,58,.4);
-  padding:6px 12px;border-radius:999px;font-size:.78rem;font-weight:600;}
-.ai-mock{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px;}
-.ai-msg{background:rgba(255,255,255,.08);border-radius:10px;padding:10px 12px;font-size:.85rem;margin-bottom:8px;}
-.ai-msg.me{background:var(--olive);color:var(--ink);margin-left:20%;font-weight:600;}
-
-/* testimonials */
-.testi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-@media (max-width:900px){.testi{grid-template-columns:1fr;}}
-.testi-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
-.stars{color:var(--olive-dark);font-size:.9rem;margin-bottom:10px;letter-spacing:2px;}
-.testi-card p{font-size:.92rem;color:var(--ink-soft);}
-.testi-name{margin-top:14px;font-weight:700;font-size:.88rem;}
-.testi-role{font-size:.78rem;color:var(--gray);}
-
 footer.site{background:var(--ink);color:#d7d9cf;padding:56px 0 28px;margin-top:40px;}
 .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;}
 @media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
@@ -213,7 +203,7 @@ footer.site li a:hover{color:var(--olive);}
 .crumbs button{color:var(--olive-dark);font-weight:600;}
 
 /* ---------- BUILDER (customize page) ---------- */
-.builder-wrap{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start;padding:40px 0 80px;}
+.builder-wrap{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start;padding:40px 28px 80px;}
 @media (max-width:980px){.builder-wrap{grid-template-columns:1fr;}}
 .builder-step{display:none;}
 .builder-step.active{display:block;}
@@ -354,7 +344,7 @@ footer.site li a:hover{color:var(--olive);}
 }
 
 /* ---------- FORM (consultation) ---------- */
-.form-wrap{max-width:760px;margin:0 auto;padding:48px 0 90px;}
+.form-wrap{max-width:760px;margin:0 auto;padding:48px 28px 90px;}
 .form-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:36px;}
 .form-summary{
   background:var(--olive-light);border:1px solid #d7e2b0;border-radius:12px;padding:16px 18px;margin-bottom:26px;font-size:.88rem;
@@ -376,16 +366,6 @@ footer.site li a:hover{color:var(--olive);}
 .radio-chip.on{background:var(--ink);color:var(--white);border-color:var(--ink);}
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:.82rem;color:var(--gray);margin:14px 0 22px;}
 .consent input{margin-top:3px;}
-.team-contacts{
-  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:26px;
-}
-.team-contacts b{display:block;margin-bottom:12px;font-size:.88rem;}
-.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
-@media (max-width:600px){.team-grid{grid-template-columns:1fr;}}
-.team-member{display:flex;flex-direction:column;gap:2px;}
-.team-member .tm-name{font-weight:700;font-size:.87rem;}
-.team-member a{font-size:.85rem;color:var(--olive-dark);font-weight:600;}
-.team-member a:hover{text-decoration:underline;}
 .confirm-box{display:none;text-align:center;padding:60px 20px;}
 .confirm-box.show{display:block;}
 .confirm-tick{
@@ -395,7 +375,7 @@ footer.site li a:hover{color:var(--olive);}
 .confirm-tick svg{width:30px;height:30px;stroke:var(--olive-dark);}
 
 /* ---------- STORE ---------- */
-.store-wrap{display:grid;grid-template-columns:1fr 330px;gap:28px;padding:36px 0 80px;align-items:start;}
+.store-wrap{display:grid;grid-template-columns:1fr 330px;gap:28px;padding:36px 28px 80px;align-items:start;}
 @media (max-width:980px){.store-wrap{grid-template-columns:1fr;}}
 .store-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px;}
 .filter-chip{
@@ -425,7 +405,7 @@ footer.site li a:hover{color:var(--olive);}
 .cart-total{display:flex;justify-content:space-between;font-weight:700;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);}
 
 /* ---------- ABOUT / CONTACT ---------- */
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start;padding:50px 0;}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start;padding:50px 28px;}
 @media (max-width:900px){.about-grid{grid-template-columns:1fr;}}
 .value-list{display:flex;flex-direction:column;gap:16px;margin-top:20px;}
 .value-item{display:flex;gap:14px;}
@@ -437,34 +417,60 @@ footer.site li a:hover{color:var(--olive);}
 .contact-card h3{font-size:1.1rem;margin-bottom:16px;}
 .contact-row{display:flex;gap:12px;margin-bottom:14px;font-size:.88rem;color:#d7d9cf;}
 .contact-row svg{width:18px;height:18px;stroke:var(--olive);flex-shrink:0;}
-.map-box{
-  margin-top:18px;border-radius:12px;height:130px;background:
-    repeating-linear-gradient(45deg, rgba(156,175,58,.15), rgba(156,175,58,.15) 10px, rgba(255,255,255,.04) 10px, rgba(255,255,255,.04) 20px);
-  display:flex;align-items:center;justify-content:center;color:#9a9d90;font-size:.78rem;border:1px dashed rgba(255,255,255,.2);
-}
 .about-form{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px;margin-top:26px;}
-
-/* ---------- AI WIDGET ---------- */
-.ai-fab{
-  position:fixed;bottom:26px;right:26px;z-index:300;background:var(--ink);color:var(--white);
-  width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;
-  box-shadow:var(--shadow-lg);
-}
-.ai-fab svg{width:26px;height:26px;stroke:var(--olive);}
-.ai-panel{
-  position:fixed;bottom:96px;right:26px;z-index:300;width:340px;max-width:88vw;background:var(--white);
-  border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid var(--line);display:none;overflow:hidden;
-}
-.ai-panel.open{display:block;}
-.ai-head{background:var(--ink);color:var(--white);padding:16px 18px;display:flex;justify-content:space-between;align-items:center;}
-.ai-head b{font-size:.9rem;}
-.ai-head span{display:block;font-size:.72rem;color:#b9bcae;}
-.ai-body{padding:16px 18px;max-height:300px;overflow-y:auto;}
-.ai-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 16px;}
-.ai-quick button{background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.76rem;font-weight:600;}
 
 /* small helpers */
 .mt-tag{display:inline-block;background:var(--olive-light);color:var(--olive-dark);font-weight:700;font-size:.72rem;padding:4px 10px;border-radius:999px;margin-bottom:14px;}
+.brand{background:none;text-align:left;color:inherit;}
+.crumbs button{background:none;font-size:inherit;}
+.drawer{visibility:hidden;transition:transform .28s ease,visibility 0s .28s;}
+.drawer.open{visibility:visible;transition:transform .28s ease;}
+:focus-visible{outline:3px solid var(--olive-dark);outline-offset:2px;}
+.plan-svg .zone:focus{outline:none;}
+.plan-svg .zone:focus-visible .hit{stroke:#7e9130;stroke-width:4;}
+[role=button],[role=checkbox]{cursor:pointer;}
+.radio-chip{background:var(--white);color:var(--ink);font-family:inherit;}
+.footer-grid>div{min-width:0;}
+.footer-bottom a{text-decoration:underline;}
+.quote-note{font-size:.8rem;color:var(--gray);margin-top:12px;}
+.ask-price{font-size:.8rem;font-weight:600;color:var(--gray);}
+.contact-row a:hover{text-decoration:underline;}
+.talk-box{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:26px;font-size:.88rem;}
+.talk-box a{color:#5f6e22;font-weight:700;text-decoration:underline;}
+.legal{max-width:760px;padding-top:40px;padding-bottom:80px;}
+.legal h2{font-size:1.15rem;margin:28px 0 8px;}
+.legal p,.legal li{font-size:.95rem;color:var(--ink-soft);margin-bottom:10px;}
+.legal ul{padding-left:20px;}
+.legal a,.consent a{text-decoration:underline;color:#5f6e22;}
+.zone-list{display:none;}
+.menu-btn{display:none;background:none;width:44px;height:44px;border-radius:10px;align-items:center;justify-content:center;color:var(--ink);}
+.menu-btn svg{width:26px;height:26px;stroke:currentColor;}
+@media (max-width:900px){
+  .menu-btn{display:flex;}
+  .nav-cta{display:flex;align-items:center;gap:8px;}
+  .navlinks.open{display:flex;flex-direction:column;align-items:stretch;gap:4px;position:absolute;top:100%;left:0;right:0;
+    background:var(--white);border-bottom:1px solid var(--line);padding:12px 20px 18px;box-shadow:var(--shadow);}
+  .navlinks.open button{text-align:left;padding:14px 16px;font-size:1rem;}
+  .zone-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px;}
+  .zone-list button{background:var(--white);border:1.5px solid var(--line);border-radius:10px;padding:12px;min-height:46px;text-align:left;
+    font-weight:600;font-size:.86rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:6px;}
+  .zone-list button.on{border-color:var(--olive);background:var(--olive-light);}
+}
+@media (max-width:560px){
+  .wrap{padding-left:20px;padding-right:20px;}
+  .builder-wrap,.form-wrap,.store-wrap,.about-grid{padding-left:20px;padding-right:20px;}
+  .nav-cta .btn{padding:10px 14px !important;font-size:.82rem;white-space:nowrap;}
+  .logo-word{font-size:.76rem;}
+  .brand{gap:7px;}
+  .brand svg{width:32px;height:32px;}
+  .nav-cta{gap:2px;}
+  .form-card{padding:24px 18px;}
+  .plan-svg .zdim{display:none;}
+  .footer-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .footer-grid>div:first-child{grid-column:1/-1;}
+  .hero-visual{margin:0 6px;}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;scroll-behavior:auto !important;}}
 </style>
 </head>
 <body>
@@ -472,7 +478,7 @@ footer.site li a:hover{color:var(--olive);}
 <!-- ============== HEADER / NAV ============== -->
 <header class="site">
   <nav class="wrap">
-    <div class="brand" onclick="showPage('home')">
+    <button class="brand" onclick="showPage('home')" aria-label="The Automation Station, home">
       <svg viewBox="0 0 100 100" fill="none">
         <path d="M8 46 L50 12 L92 46" stroke="#1b1c1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
         <path d="M20 40 V51" stroke="#1b1c1a" stroke-width="7" stroke-linecap="round" fill="none"/>
@@ -509,15 +515,16 @@ footer.site li a:hover{color:var(--olive);}
         </g>
       </svg>
       <div class="logo-word">THE AUTOMATION<span class="station">STATION</span></div>
-    </div>
+    </button>
     <div class="navlinks" id="navlinks">
       <button data-nav="home" class="active" onclick="showPage('home')">Home</button>
       <button data-nav="customize" onclick="showPage('customize')">Customize &amp; Advise</button>
-      <button data-nav="store" onclick="showPage('store')">Store</button>
+      <button data-nav="store" onclick="showPage('store')">Products</button>
       <button data-nav="about" onclick="showPage('about')">About &amp; Contact</button>
     </div>
     <div class="nav-cta">
       <button class="btn btn-accent" style="padding:11px 20px;" onclick="showPage('customize')">Start Building</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navlinks" onclick="toggleMenu()"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </nav>
 </header>
@@ -530,21 +537,21 @@ footer.site li a:hover{color:var(--olive);}
       <div>
         <p class="eyebrow">Home · Garden · Office · Garage · Light Industrial</p>
         <h1>Automation that actually feels <span class="accent">effortless.</span></h1>
-        <p class="lead">The Automation Station helps you design, plan and install smart automation for every corner of your property — with free self-help tools, or our engineers doing it for you.</p>
+        <p class="lead">The Automation Station helps you design, plan and install smart automation for every corner of your property — with a free online planner, or our team doing it for you.</p>
         <div class="cta-row">
           <button class="btn btn-primary" onclick="showPage('customize')">Design My Automation — Free</button>
-          <button class="btn btn-outline" onclick="showPage('about')">Book a Consultation</button>
+          <button class="btn btn-outline" onclick="showPage('consultation')">Book a Consultation</button>
         </div>
         <div class="trust-row">
-          <div><strong>1,200+</strong>properties automated</div>
-          <div><strong>4.9/5</strong>average client rating</div>
-          <div><strong>5 yr</strong>workmanship warranty</div>
+          <div><strong>Free</strong>online plan builder</div>
+          <div><strong>Free</strong>phone or video consultation</div>
+          <div><strong>In writing</strong>every quote, upfront</div>
         </div>
       </div>
       <div class="hero-visual">
         <div class="chip-float chip1"><span class="dot"></span>Lighting scene activated</div>
         <div class="chip-float chip2"><span class="dot"></span>Gate secured · 22:14</div>
-        <div class="chip-float chip3"><span class="dot"></span>Irrigation saved 800L this week</div>
+        <div class="chip-float chip3"><span class="dot"></span>Irrigation paused · rain expected</div>
         <div class="hero-card">
           <div class="hero-house">
             <svg viewBox="0 0 100 100" fill="none">
@@ -594,25 +601,25 @@ footer.site li a:hover{color:var(--olive);}
         <p>Pick a category to jump straight into the builder, or browse everything we cover.</p>
       </div>
       <div class="grid-4">
-        <div class="svc-card" onclick="showPage('customize');preselectType('house')">
+        <div class="svc-card" role="button" tabindex="0" onclick="showPage('customize');preselectType('house')">
           <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></div>
           <h3>Home</h3>
-          <p>Lighting, climate, security, entertainment &amp; energy — all working together.</p>
+          <p>Lighting, climate, security, blinds &amp; energy — all working together.</p>
         </div>
-        <div class="svc-card" onclick="showPage('customize');preselectType('garden')">
+        <div class="svc-card" role="button" tabindex="0" onclick="showPage('customize');preselectType('garden')">
           <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3c3 3 3 7 0 10-3-3-3-7 0-10z"/><path d="M12 13v8"/><path d="M8 21h8"/></svg></div>
           <h3>Garden</h3>
-          <p>Smart irrigation, outdoor lighting, pool &amp; weather-aware scheduling.</p>
+          <p>Smart irrigation, outdoor lighting, cameras &amp; weather-aware scheduling.</p>
         </div>
-        <div class="svc-card" onclick="showPage('customize');preselectType('office')">
+        <div class="svc-card" role="button" tabindex="0" onclick="showPage('customize');preselectType('office')">
           <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
           <h3>Small Office</h3>
-          <p>Access control, meeting-room automation, occupancy-based energy saving.</p>
+          <p>Access control, lighting, climate &amp; energy monitoring for the workplace.</p>
         </div>
-        <div class="svc-card" onclick="showPage('customize');preselectType('garage')">
+        <div class="svc-card" role="button" tabindex="0" onclick="showPage('customize');preselectType('garage')">
           <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 21V9l9-6 9 6v12"/><path d="M3 21h18"/><path d="M9 21v-7h6v7"/></svg></div>
           <h3>Garage &amp; Gate</h3>
-          <p>Remote gate/garage control, vehicle sensors, license-plate recognition.</p>
+          <p>Remote gate and garage control, lighting &amp; cameras.</p>
         </div>
       </div>
     </div>
@@ -627,8 +634,8 @@ footer.site li a:hover{color:var(--olive);}
       <div class="steps">
         <div class="step-card"><div class="step-num">1</div><h4>Tell us your space</h4><p>House, garden, office, garage or a mix — select what you want to automate.</p></div>
         <div class="step-card"><div class="step-num">2</div><h4>Build your plan</h4><p>Click through a bird's-eye layout and choose automations, zone by zone.</p></div>
-        <div class="step-card"><div class="step-num">3</div><h4>Get expert input or shop</h4><p>Book a free consultation with our engineers, or go straight to a pre-filtered store.</p></div>
-        <div class="step-card"><div class="step-num">4</div><h4>Install &amp; enjoy</h4><p>DIY with our guides, or let our certified installers handle everything.</p></div>
+        <div class="step-card"><div class="step-num">3</div><h4>Get expert input or a quote</h4><p>Book a free consultation with our team, or pick products and ask for a quote.</p></div>
+        <div class="step-card"><div class="step-num">4</div><h4>Install &amp; enjoy</h4><p>Install it yourself, or let our team handle everything.</p></div>
       </div>
     </div>
   </section>
@@ -650,7 +657,7 @@ footer.site li a:hover{color:var(--olive);}
         <div class="step-card">
           <div class="step-num">2</div>
           <h4>Phone / Video Consultation</h4>
-          <p>Talk your plan through with a real engineer before committing to anything.</p>
+          <p>Talk your plan through with a real person before committing to anything.</p>
           <div class="price-pill free">Free</div>
         </div>
         <div class="step-card">
@@ -662,48 +669,11 @@ footer.site li a:hover{color:var(--olive);}
         <div class="step-card">
           <div class="step-num">4</div>
           <h4>Installation</h4>
-          <p>Certified installers, standard labour rates, quoted in writing upfront.</p>
+          <p>Standard labour rates, quoted in writing upfront. Registered electricians sign the Certificate of Compliance (CoC) for electrical work.</p>
           <div class="price-pill">Quoted before work begins</div>
         </div>
       </div>
       <p style="margin-top:22px;font-size:.8rem;color:var(--gray);max-width:720px;">Design fee terms (crediting window and exclusions) are confirmed in writing when you book an on-site visit. This overview is for information only and isn't a binding quote.</p>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="ai-band">
-        <div>
-          <p class="eyebrow" style="color:var(--olive);">AI-assisted, human-verified</p>
-          <h2>Your automation advisor, on call.</h2>
-          <p>Ask it what to automate first, whether two devices are compatible, or what a similar-sized home typically needs. It recommends — our engineers still sign off before anything ships.</p>
-          <div class="ai-tags">
-            <span>Guided builder suggestions</span>
-            <span>Product Q&amp;A</span>
-            <span>Budget estimates</span>
-            <span>Always human-reviewed</span>
-          </div>
-        </div>
-        <div class="ai-mock">
-          <div class="ai-msg me">What's a good starting point for a 3-bed house?</div>
-          <div class="ai-msg">Start with entrance security + smart lighting in living areas — highest impact, fastest payback. Want me to add these to your plan?</div>
-          <div class="ai-msg me">Yes, and show me pricing.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Trusted by homeowners like you</p>
-        <h2>What clients say</h2>
-      </div>
-      <div class="testi">
-        <div class="testi-card"><div class="stars">★★★★★</div><p>"I used the builder just to get ideas, ended up booking the full consultation. Genuinely felt like they understood the house before they even arrived."</p><div class="testi-name">Marietjie B.</div><div class="testi-role">Homeowner, Centurion</div></div>
-        <div class="testi-card"><div class="stars">★★★★★</div><p>"Bought the gate motor and sensors straight from the store after building my plan online. Saved me a site visit for something simple."</p><div class="testi-name">Johan S.</div><div class="testi-role">Homeowner, Stellenbosch</div></div>
-        <div class="testi-card"><div class="stars">★★★★★</div><p>"Our small office now locks itself, dims the lights after hours and tells me if a door was left open. Setup was painless."</p><div class="testi-name">Aisha K.</div><div class="testi-role">Office Manager, Cape Town</div></div>
-      </div>
     </div>
   </section>
 
@@ -715,7 +685,7 @@ footer.site li a:hover{color:var(--olive);}
     <div class="wrap">
       <p class="crumbs"><button onclick="showPage('home')">Home</button> / Customize &amp; Advise</p>
       <h1>Design your automation plan</h1>
-      <p>Pick your space, click through the layout, and build a plan you can hand to our engineers — or shop yourself.</p>
+      <p>Pick your space, click through the layout, and build a plan you can hand to our team — or use to pick products yourself.</p>
     </div>
   </div>
 
@@ -726,23 +696,23 @@ footer.site li a:hover{color:var(--olive);}
         <h3 style="margin-bottom:6px;">Step 1 — What are you automating?</h3>
         <p style="color:var(--gray);font-size:.88rem;margin-bottom:16px;">Pick one or more — for example a house <em>and</em> its garden.</p>
         <div class="type-grid" id="typeGrid">
-          <div class="type-card" data-type="house" onclick="toggleType('house')">
+          <div class="type-card" role="button" tabindex="0" aria-pressed="false" data-type="house" onclick="toggleType('house')">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg>
             <span>House</span>
           </div>
-          <div class="type-card" data-type="garden" onclick="toggleType('garden')">
+          <div class="type-card" role="button" tabindex="0" aria-pressed="false" data-type="garden" onclick="toggleType('garden')">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 3c3 3 3 7 0 10-3-3-3-7 0-10z"/><path d="M12 13v8"/><path d="M8 21h8"/></svg>
             <span>Garden</span>
           </div>
-          <div class="type-card" data-type="office" onclick="toggleType('office')">
+          <div class="type-card" role="button" tabindex="0" aria-pressed="false" data-type="office" onclick="toggleType('office')">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
             <span>Small Office</span>
           </div>
-          <div class="type-card" data-type="garage" onclick="toggleType('garage')">
+          <div class="type-card" role="button" tabindex="0" aria-pressed="false" data-type="garage" onclick="toggleType('garage')">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 21V9l9-6 9 6v12"/><path d="M3 21h18"/><path d="M9 21v-7h6v7"/></svg>
             <span>Garage</span>
           </div>
-          <div class="type-card" data-type="industrial" onclick="toggleType('industrial')">
+          <div class="type-card" role="button" tabindex="0" aria-pressed="false" data-type="industrial" onclick="toggleType('industrial')">
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 21V10l5 3V10l5 3V10l5 3v8H3z"/></svg>
             <span>Small Industrial</span>
           </div>
@@ -751,14 +721,14 @@ footer.site li a:hover{color:var(--olive);}
         <div class="platform-box">
           <h4>Do you already have a smart home platform or hub? <span class="opt-tag">Optional</span></h4>
           <div class="radio-row" id="platformRow">
-            <div class="radio-chip" data-platform="apple">Apple HomeKit</div>
-            <div class="radio-chip" data-platform="android">Google / Android Home</div>
-            <div class="radio-chip" data-platform="hub">I have another hub</div>
-            <div class="radio-chip" data-platform="unsure">Not sure</div>
-            <div class="radio-chip" data-platform="none">None yet</div>
+            <button type="button" class="radio-chip" aria-pressed="false" data-platform="apple">Apple HomeKit</button>
+            <button type="button" class="radio-chip" aria-pressed="false" data-platform="android">Google / Android Home</button>
+            <button type="button" class="radio-chip" aria-pressed="false" data-platform="hub">I have another hub</button>
+            <button type="button" class="radio-chip" aria-pressed="false" data-platform="unsure">Not sure</button>
+            <button type="button" class="radio-chip" aria-pressed="false" data-platform="none">None yet</button>
           </div>
-          <input type="text" id="platformOtherInput" placeholder="Which hub/brand? (optional, helps our engineers)">
-          <p class="platform-hint">We'll use this to recommend a compatible, well-priced hub in your store — skip it if you're already set up.</p>
+          <input type="text" id="platformOtherInput" aria-label="Which hub or brand?" placeholder="Which hub/brand? (optional, helps our team)">
+          <p class="platform-hint">We'll use this to suggest a hub on the products page — skip it if you're already set up.</p>
         </div>
 
         <button class="btn btn-primary" style="margin-top:26px;" id="toStep2" disabled onclick="goStep2()">Continue to layout →</button>
@@ -773,7 +743,8 @@ footer.site li a:hover{color:var(--olive);}
         <p style="color:var(--gray);font-size:.9rem;margin-bottom:14px;">Click any room or area to add automations. Hatched areas already have something selected.</p>
         <div class="space-tabs" id="spaceTabs"></div>
         <div class="birdseye" id="planWrap"></div>
-        <p class="plan-note">Illustrative layouts — our engineers adapt everything to your actual property.</p>
+        <div class="zone-list" id="zoneList" aria-label="Rooms and areas"></div>
+        <p class="plan-note">Illustrative layouts — our team adapts everything to your actual property.</p>
         <button class="btn btn-primary" id="buildCompleteBtn" style="margin-top:26px;" disabled onclick="buildComplete()">Build Complete — See My Options →</button>
       </div>
     </div>
@@ -784,6 +755,7 @@ footer.site li a:hover{color:var(--olive);}
       <p class="sub">Everything you add across zones lands here.</p>
       <ul class="plan-list" id="planList"></ul>
       <div class="plan-empty" id="planEmpty">No automations added yet — click a zone to start.</div>
+      <button class="btn btn-ghost" id="resetPlanBtn" style="display:none;width:100%;margin-top:16px;padding:10px 16px;font-size:.85rem;" onclick="startOver()">↺ Start over</button>
     </aside>
   </div>
 </main>
@@ -796,11 +768,12 @@ footer.site li a:hover{color:var(--olive);}
         <div>
           <p class="eyebrow">Recommended</p>
           <h2>Get a professional consultation</h2>
-          <p class="desc">Send your plan straight to our engineers. We'll review it, refine it for your property, and quote you — no obligation. This is where most of the "magic" happens: real feasibility checks, compatibility, and pro-grade recommendations.</p>
+          <p class="desc">Send your plan straight to our team. We'll review it, check what's feasible and compatible on your property, and quote you — no obligation.</p>
           <div class="split-cta">
             <button class="btn btn-accent" onclick="showPage('consultation')">Book My Free Consultation</button>
           </div>
           <p style="margin-top:14px;font-size:.8rem;color:#b9bcae;">Online plan review &amp; phone/video consultation: free. On-site design visits from R950 — fully credited to your project if you proceed.</p>
+          <button style="margin-top:14px;background:none;color:#d7d9cf;font-size:.85rem;text-decoration:underline;padding:6px 0;" onclick="startOver()">↺ Start over with a new plan</button>
         </div>
         <div class="split-visual">
           <svg viewBox="0 0 24 24" width="90" height="90" fill="none" stroke="#9caf3a" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
@@ -812,10 +785,10 @@ footer.site li a:hover{color:var(--olive);}
       <div class="wrap">
         <div>
           <p class="eyebrow">Self-help</p>
-          <h2>Shop it yourself</h2>
-          <p class="desc">Take your plan straight to our store, pre-filtered and added to a cart you can still customise. Great if you're comfortable installing, or just want to price things out first.</p>
+          <h2>Pick your own products</h2>
+          <p class="desc">See products matched to your plan, adjust the list, and ask us for a quote. Great if you're comfortable installing, or just want to price things out first.</p>
           <div class="split-cta">
-            <button class="btn btn-outline" onclick="showPage('store')">Go to My Filtered Store</button>
+            <button class="btn btn-outline" onclick="showPage('store')">See Matching Products</button>
           </div>
         </div>
         <div class="split-visual">
@@ -830,9 +803,9 @@ footer.site li a:hover{color:var(--olive);}
 <main id="page-consultation" class="page">
   <div class="page-hero">
     <div class="wrap">
-      <p class="crumbs"><button onclick="showPage('split')">← Back</button> / Book a Consultation</p>
+      <p class="crumbs"><button onclick="showPage('home')">Home</button> / Book a Consultation</p>
       <h1>Tell us about your project</h1>
-      <p>10 quick fields. Our team responds within one business day.</p>
+      <p>Fill this in and we'll put it into a WhatsApp message for you to send. Our team responds within one business day.</p>
     </div>
   </div>
   <div class="wrap form-wrap">
@@ -842,54 +815,49 @@ footer.site li a:hover{color:var(--olive);}
         <span id="consultSummaryText">No items yet — that's okay, we can also start from scratch on the call.</span>
       </div>
 
-      <div class="team-contacts">
-        <b>Prefer to speak to someone directly? Contact our consultation team:</b>
-        <div class="team-grid">
-          <div class="team-member"><span class="tm-name">Johan Malherbe</span><a href="tel:+27824147006">+27 (82) 414-7006</a></div>
-          <div class="team-member"><span class="tm-name">Clinton Victor</span><a href="tel:+27828939736">+27 (82) 893-9736</a></div>
-          <div class="team-member"><span class="tm-name">Alec Green</span><a href="tel:+27825128556">+27 (82) 512-8556</a></div>
-        </div>
-      </div>
+      <div class="talk-box">Prefer to talk? Call <a href="tel:+27825128556">082 512 8556</a>.</div>
 
       <form onsubmit="submitConsult(event)">
         <div class="f-grid">
-          <div class="f-field"><label>Full name *</label><input required type="text" placeholder="Jane Dlamini"></div>
-          <div class="f-field"><label>Email *</label><input required type="email" placeholder="jane@email.com"></div>
-          <div class="f-field"><label>Phone / WhatsApp *</label><input required type="tel" placeholder="082 000 0000"></div>
-          <div class="f-field"><label>Property type</label>
-            <select><option>House</option><option>Garden / outdoor</option><option>Small office</option><option>Garage / gate</option><option>Small industrial</option><option>Mixed / multiple</option></select>
+          <div class="f-field"><label for="cName">Full name *</label><input id="cName" autocomplete="name" required type="text" placeholder="Jane Dlamini"></div>
+          <div class="f-field"><label for="cEmail">Email</label><input id="cEmail" autocomplete="email" type="email" placeholder="jane@email.com"></div>
+          <div class="f-field"><label for="cPhone">Phone / WhatsApp *</label><input id="cPhone" autocomplete="tel" required type="tel" placeholder="082 000 0000"></div>
+          <div class="f-field"><label for="cType">Property type</label>
+            <select id="cType"><option>House</option><option>Garden / outdoor</option><option>Small office</option><option>Garage / gate</option><option>Small industrial</option><option>Mixed / multiple</option></select>
           </div>
-          <div class="f-field full"><label>Property address / area *</label><input required type="text" placeholder="Suburb, city — full address on confirmation"></div>
+          <div class="f-field full"><label for="cArea">Suburb and city *</label><input id="cArea" required type="text" placeholder="e.g. Rietvalleirand, Pretoria"></div>
           <div class="f-field full">
-            <label>Project scope (auto-filled from your plan — edit freely)</label>
-            <textarea id="scopeTextarea">Describe what you'd like automated...</textarea>
+            <label for="scopeTextarea">Project scope (auto-filled from your plan — edit freely)</label>
+            <textarea id="scopeTextarea" placeholder="Describe what you'd like automated..."></textarea>
           </div>
-          <div class="f-field"><label>Estimated budget</label>
-            <select><option>Under R15,000</option><option>R15,000 – R50,000</option><option>R50,000 – R150,000</option><option>R150,000+</option><option>Not sure yet</option></select>
+          <div class="f-field"><label for="cBudget">Estimated budget</label>
+            <select id="cBudget"><option>Under R15,000</option><option>R15,000 – R50,000</option><option>R50,000 – R150,000</option><option>R150,000+</option><option selected>Not sure yet</option></select>
           </div>
-          <div class="f-field"><label>Timeline</label>
-            <select><option>As soon as possible</option><option>Within a month</option><option>1–3 months</option><option>Just exploring</option></select>
+          <div class="f-field"><label for="cTime">Timeline</label>
+            <select id="cTime"><option>As soon as possible</option><option>Within a month</option><option>1–3 months</option><option>Just exploring</option></select>
           </div>
           <div class="f-field full">
-            <label>Preferred contact method</label>
-            <div class="radio-row">
-              <div class="radio-chip on" data-group="contact">Phone call</div>
-              <div class="radio-chip" data-group="contact">WhatsApp</div>
-              <div class="radio-chip" data-group="contact">Email</div>
-              <div class="radio-chip" data-group="contact">Site visit</div>
+            <span style="font-size:.82rem;font-weight:600;">Preferred contact method</span>
+            <div class="radio-row" role="group" aria-label="Preferred contact method">
+              <button type="button" class="radio-chip on" aria-pressed="true" data-group="contact">Phone call</button>
+              <button type="button" class="radio-chip" aria-pressed="false" data-group="contact">WhatsApp</button>
+              <button type="button" class="radio-chip" aria-pressed="false" data-group="contact">Email</button>
+              <button type="button" class="radio-chip" aria-pressed="false" data-group="contact">Site visit</button>
             </div>
           </div>
-          <div class="f-field full"><label>Anything else our engineers should know?</label><textarea placeholder="Access details, existing equipment, tricky constraints..."></textarea></div>
+          <div class="f-field full"><label for="cNotes">Anything else we should know?</label><textarea id="cNotes" placeholder="Access details, existing equipment, tricky constraints..."></textarea></div>
         </div>
-        <div class="consent"><input type="checkbox" required><span>I agree to be contacted by The Automation Station about this enquiry, in line with the privacy policy.</span></div>
-        <button class="btn btn-primary" type="submit" style="width:100%;">Submit Consultation Request</button>
+        <div class="consent"><input type="checkbox" id="cConsent" required><label for="cConsent">I agree to be contacted by The Automation Station about this enquiry, in line with the <a href="#/privacy">privacy policy</a>.</label></div>
+        <button class="btn btn-primary" type="submit" style="width:100%;">Continue in WhatsApp</button>
       </form>
     </div>
     <div class="form-card confirm-box" id="confirmBox">
       <div class="confirm-tick"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg></div>
-      <h2 style="font-size:1.4rem;">Request received</h2>
-      <p style="color:var(--gray);margin-top:8px;">One of our engineers will be in touch within one business day. (Demo only — no data was sent.)</p>
-      <button class="btn btn-outline" style="margin-top:22px;" onclick="showPage('home')">Back to Home</button>
+      <h2 style="font-size:1.4rem;">Now press Send in WhatsApp</h2>
+      <p style="color:var(--gray);margin-top:8px;">WhatsApp should have opened with your details filled in. We only receive them once you press Send there.</p>
+      <p style="margin-top:20px;"><a class="btn btn-accent" id="waAgain" href="#" target="_blank" rel="noopener">Open WhatsApp again</a></p>
+      <p style="color:var(--gray);margin-top:16px;font-size:.88rem;">No WhatsApp? Call <a href="tel:+27825128556" style="text-decoration:underline;">082 512 8556</a>.</p>
+      <button class="btn btn-outline" style="margin-top:22px;" onclick="showConsultForm()">Edit my details</button>
     </div>
   </div>
 </main>
@@ -898,9 +866,9 @@ footer.site li a:hover{color:var(--olive);}
 <main id="page-store" class="page">
   <div class="page-hero">
     <div class="wrap">
-      <p class="crumbs"><button onclick="showPage('split')">← Back</button> / Store</p>
-      <h1>Your store, pre-filtered</h1>
-      <p id="storeIntro">Based on your plan, we've picked out matching products and added our top suggestions to your cart. Adjust anything.</p>
+      <p class="crumbs"><button onclick="showPage('home')">Home</button> / Products</p>
+      <h1>Products</h1>
+      <p id="storeIntro"></p>
     </div>
   </div>
   <div class="wrap store-wrap">
@@ -909,12 +877,12 @@ footer.site li a:hover{color:var(--olive);}
       <div class="prod-grid" id="prodGrid"></div>
     </div>
     <aside class="cart-side">
-      <h3 style="margin-bottom:14px;">Your Cart <span class="plan-count-badge" id="cartCount">0</span></h3>
+      <h3 style="margin-bottom:14px;">Your Quote List <span class="plan-count-badge" id="cartCount">0</span></h3>
       <div id="cartItems"></div>
-      <div class="cart-empty plan-empty" id="cartEmpty">Cart is empty — add products from the list.</div>
-      <div class="cart-total"><span>Subtotal</span><span id="cartTotal">R 0</span></div>
-      <button class="btn btn-primary" style="width:100%;margin-top:14px;">Checkout (Demo)</button>
+      <div class="cart-empty plan-empty" id="cartEmpty">Nothing here yet — add products from the list.</div>
+      <button class="btn btn-primary" id="quoteBtn" style="width:100%;margin-top:14px;" onclick="requestQuote()">Request a Quote on WhatsApp</button>
       <button class="btn btn-ghost" style="width:100%;margin-top:10px;" onclick="showPage('consultation')">Not sure? Ask for a consultation instead</button>
+      <p class="quote-note">We confirm brands, stock and prices in a written quote. You don't pay anything here.</p>
     </aside>
   </div>
 </main>
@@ -935,32 +903,84 @@ footer.site li a:hover{color:var(--olive);}
       <p style="color:var(--gray);margin-top:14px;">The Automation Station was founded to close the gap between flashy gadgets and automation that actually holds up — reliable, serviceable, and designed around how you actually use your space. We work across homes, gardens, small offices, garages and light industrial sites, and we built our website's free planning tools so anyone, technical or not, can walk in with a clear plan.</p>
 
       <div class="value-list">
-        <div class="value-item"><div class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><div><h4>Engineered, not just installed</h4><p>Every plan is reviewed by a qualified technician before it's quoted.</p></div></div>
+        <div class="value-item"><div class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><div><h4>Engineered, not just installed</h4><p>Our team reviews every plan before it's quoted.</p></div></div>
         <div class="value-item"><div class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><div><h4>For everyone, not just enthusiasts</h4><p>Our tools are built so a first-timer and a seasoned DIYer both feel at home.</p></div></div>
-        <div class="value-item"><div class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div><h4>Free help, honestly offered</h4><p>The builder and store are free to use, no strings — consultation is optional, not forced.</p></div></div>
+        <div class="value-item"><div class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div><h4>Free help, honestly offered</h4><p>The builder is free to use, no strings — consultation is optional, not forced.</p></div></div>
       </div>
 
       <div class="about-form">
         <h3 style="margin-bottom:14px;">Quick message</h3>
-        <form onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Sent — thank you!';">
+        <form onsubmit="submitQuick(event)">
           <div class="f-grid">
-            <div class="f-field"><label>Name</label><input type="text" required></div>
-            <div class="f-field"><label>Email</label><input type="email" required></div>
-            <div class="f-field full"><label>Message</label><textarea required placeholder="How can we help?"></textarea></div>
+            <div class="f-field full"><label for="qName">Name</label><input id="qName" autocomplete="name" type="text" required></div>
+            <div class="f-field full"><label for="qMsg">Message</label><textarea id="qMsg" required placeholder="How can we help?"></textarea></div>
           </div>
-          <button class="btn btn-primary" type="submit">Send Message</button>
+          <button class="btn btn-primary" type="submit">Continue in WhatsApp</button>
+          <p class="quote-note" id="quickNote" role="status"></p>
         </form>
       </div>
     </div>
 
     <div class="contact-card">
       <h3>Get in touch</h3>
-      <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> +27 82 000 0000</div>
-      <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg> hello@theautomationstation.co.za</div>
-      <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Unit 4, Innovation Park, Centurion</div>
+      <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> <span><a href="tel:+27825128556">082 512 8556</a> · <a href="https://wa.me/27825128556" target="_blank" rel="noopener">WhatsApp</a></span></div>
+      <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> 519 View Street, Rietvalleirand, 0174</div>
       <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Mon–Fri 08:00–17:00 · Sat 09:00–13:00</div>
-      <div class="map-box">Map preview (demo placeholder)</div>
+      <a class="btn btn-accent" style="width:100%;margin-top:10px;" href="https://www.google.com/maps/search/?api=1&amp;query=519+View+Street+Rietvalleirand+0174+South+Africa" target="_blank" rel="noopener">Open in Google Maps</a>
     </div>
+  </div>
+</main>
+
+<!-- ============== PAGE: PRIVACY ============== -->
+<main id="page-privacy" class="page">
+  <div class="page-hero"><div class="wrap">
+    <p class="crumbs"><button onclick="showPage('home')">Home</button> / Privacy policy</p>
+    <h1>Privacy policy</h1><p>Last updated: 1 January 2027</p>
+  </div></div>
+  <div class="wrap legal">
+    <p>This policy explains what The Automation Station ("we") does with your personal information, in line with South Africa's Protection of Personal Information Act (POPIA).</p>
+    <h2>What we collect, and why</h2>
+    <p>When you send us an enquiry, we receive what you put in it: your name, phone number, email address if you give one, suburb, and details of your project. We use this to answer you, prepare a quote, arrange a visit and do the work you ask for. We don't sell it or use it for unrelated marketing.</p>
+    <p>You choose what to send. Without a way to reach you, we can't respond to your enquiry.</p>
+    <h2>How enquiries reach us</h2>
+    <p>Our forms put your details into a WhatsApp message on your own device. This website doesn't keep a copy, and we receive nothing until you press Send. WhatsApp handles the message under its own privacy policy.</p>
+    <h2>What stays in your browser</h2>
+    <p>Your automation plan and quote list are kept in your browser tab so a refresh doesn't lose them. They are removed when you close the tab or choose "Start over". We don't use advertising or tracking cookies.</p>
+    <h2>Other companies involved</h2>
+    <ul>
+      <li>Netlify hosts this website and may log technical details such as your IP address.</li>
+      <li>Google supplies the fonts on this site, so your browser contacts Google when a page loads.</li>
+      <li>WhatsApp carries your enquiry.</li>
+    </ul>
+    <p>These companies may process information outside South Africa. We may also share the details a supplier or installer needs to do your job.</p>
+    <h2>How long we keep it</h2>
+    <p>We keep enquiry and project details for as long as we need them to help you, support work we've done, and meet legal and tax requirements. After that we delete them.</p>
+    <h2>Your rights</h2>
+    <p>You can ask us what we hold about you, ask us to correct or delete it, or object to how we use it. Call or WhatsApp <a href="tel:+27825128556">082 512 8556</a>, or write to 519 View Street, Rietvalleirand, 0174.</p>
+    <p>If you're unhappy with our answer, you can complain to the <a href="https://inforegulator.org.za/" target="_blank" rel="noopener">Information Regulator</a>.</p>
+  </div>
+</main>
+
+<!-- ============== PAGE: TERMS ============== -->
+<main id="page-terms" class="page">
+  <div class="page-hero"><div class="wrap">
+    <p class="crumbs"><button onclick="showPage('home')">Home</button> / Terms</p>
+    <h1>Website terms</h1><p>Last updated: 1 January 2027</p>
+  </div></div>
+  <div class="wrap legal">
+    <p>These terms apply when you use this website, run by The Automation Station, 519 View Street, Rietvalleirand, 0174, <a href="tel:+27825128556">082 512 8556</a>.</p>
+    <h2>Planning tools</h2>
+    <p>The plan builder, floor plans and product suggestions are a starting point. They aren't drawings of your property or a design, and they don't confirm that an item will suit your home or work with what you already have. We check that with you before quoting.</p>
+    <h2>Products and quotes</h2>
+    <p>You can't buy anything on this website. A quote list or enquiry is a request, not an order. There is an agreement between us only once you accept a written quote, and that quote sets out the price, items, work, warranty and payment terms.</p>
+    <h2>On-site design visits</h2>
+    <p>On-site visits are charged from R950. We confirm the exact fee before you book. If you go ahead with the project within 60 days of the visit, we credit the fee to your project. The full terms are confirmed in writing when you book.</p>
+    <h2>Using the site</h2>
+    <p>We try to keep the site accurate and available, but it may contain mistakes or be offline at times. Please don't misuse it or copy its content for commercial use without asking us.</p>
+    <h2>Your rights</h2>
+    <p>Nothing here takes away rights you have under the Consumer Protection Act or any other law. South African law applies.</p>
+    <h2>Privacy</h2>
+    <p>Our <a href="#/privacy">privacy policy</a> explains how we handle your information.</p>
   </div>
 </main>
 
@@ -972,47 +992,28 @@ footer.site li a:hover{color:var(--olive);}
       <p style="margin-top:14px;font-size:.85rem;max-width:280px;">Smart homes. Professionally engineered. Automation for homes, gardens, offices, garages and light industrial sites.</p>
     </div>
     <div><h5>Explore</h5><ul>
-      <li><a onclick="showPage('home')">Home</a></li>
-      <li><a onclick="showPage('customize')">Customize &amp; Advise</a></li>
-      <li><a onclick="showPage('store')">Store</a></li>
-      <li><a onclick="showPage('about')">About &amp; Contact</a></li>
+      <li><a href="#/home">Home</a></li>
+      <li><a href="#/customize">Customize &amp; Advise</a></li>
+      <li><a href="#/store">Products</a></li>
+      <li><a href="#/about">About &amp; Contact</a></li>
     </ul></div>
     <div><h5>Services</h5><ul>
       <li>Home Automation</li><li>Garden &amp; Irrigation</li><li>Small Office</li><li>Garage &amp; Gate</li>
     </ul></div>
     <div><h5>Contact</h5><ul>
-      <li>+27 82 000 0000</li><li>hello@theautomationstation.co.za</li><li>Centurion, South Africa</li>
+      <li><a href="tel:+27825128556">082 512 8556</a></li><li><a href="https://wa.me/27825128556" target="_blank" rel="noopener">WhatsApp us</a></li><li>519 View Street, Rietvalleirand, 0174</li>
     </ul></div>
   </div>
   <div class="wrap footer-bottom">
-    <span>© 2026 The Automation Station. Demo site for design review.</span>
+    <span>© 2027 The Automation Station · <a href="#/privacy">Privacy policy</a> · <a href="#/terms">Terms</a></span>
     <span>Smart Homes. Professionally Engineered.</span>
   </div>
 </footer>
 
-<!-- ============== AI WIDGET ============== -->
-<button class="ai-fab" onclick="toggleAI()">
-  <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2a5 5 0 015 5v2a5 5 0 01-10 0V7a5 5 0 015-5z"/><path d="M8 21h8M12 17v4"/></svg>
-</button>
-<div class="ai-panel" id="aiPanel">
-  <div class="ai-head">
-    <div><b>Automation Advisor</b><span>AI-assisted · human-verified</span></div>
-    <button onclick="toggleAI()" style="background:none;color:white;font-size:1.1rem;">✕</button>
-  </div>
-  <div class="ai-body" id="aiBody">
-    <div class="ai-msg">Hi! I can suggest what to automate first, explain a product, or estimate rough pricing. This is a demo preview — try a quick question below.</div>
-  </div>
-  <div class="ai-quick">
-    <button onclick="aiReply('start')">Where should I start?</button>
-    <button onclick="aiReply('budget')">Rough budget for a 3-bed house?</button>
-    <button onclick="aiReply('compat')">Do my devices need to match brands?</button>
-  </div>
-</div>
-
 <!-- ============== DRAWER (zone automation options) ============== -->
 <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
-<div class="drawer" id="drawer">
-  <button class="drawer-close" onclick="closeDrawer()">✕</button>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+  <button class="drawer-close" aria-label="Close" onclick="closeDrawer()">✕</button>
   <h3 id="drawerTitle" style="margin:6px 0 4px;">Zone options</h3>
   <p style="color:var(--gray);font-size:.85rem;margin-bottom:20px;">Select any automations for this zone. You can revisit it anytime.</p>
   <div id="drawerOptions"></div>
@@ -1020,14 +1021,88 @@ footer.site li a:hover{color:var(--olive);}
 
 <script>
 /* ---------------- NAVIGATION ---------------- */
+// each page has its own address (#/store), so Back, refresh and shared links work
+const PAGE_TITLES = {
+  home:'The Automation Station — Smart Homes. Professionally Engineered.',
+  customize:'Design your automation plan', split:'Your plan: next steps', consultation:'Book a consultation',
+  store:'Products', about:'About & contact', privacy:'Privacy policy', terms:'Terms'
+};
+function pageFromAddress(){
+  const id = location.hash.replace(/^#\/?/,'');
+  return PAGE_TITLES[id] ? id : 'home';
+}
 function showPage(id){
+  if(location.hash === '#/'+id) renderPage(id); else location.hash = '#/'+id;
+}
+function renderPage(id){
   document.querySelectorAll('.page').forEach(p=>p.classList.remove('visible'));
   document.getElementById('page-'+id).classList.add('visible');
-  document.querySelectorAll('.navlinks button').forEach(b=>b.classList.remove('active'));
-  const navBtn = document.querySelector('.navlinks button[data-nav="'+id+'"]');
-  if(navBtn) navBtn.classList.add('active');
-  window.scrollTo({top:0,behavior:'smooth'});
+  document.querySelectorAll('.navlinks button').forEach(b=>{
+    const on = b.dataset.nav===id;
+    b.classList.toggle('active', on);
+    if(on) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');
+  });
+  document.title = id==='home' ? PAGE_TITLES.home : PAGE_TITLES[id]+' — The Automation Station';
+  toggleMenu(false);
+  closeDrawer();
+  window.scrollTo({top:0,behavior:'instant'});
   if(id==='store') renderStore();
+  if(id==='consultation'){ showConsultForm(); refreshConsultSummary(); }
+}
+window.addEventListener('hashchange', ()=>renderPage(pageFromAddress()));
+function toggleMenu(open){
+  const nav = document.getElementById('navlinks');
+  const on = nav.classList.toggle('open', open);
+  document.getElementById('menuBtn').setAttribute('aria-expanded', on);
+}
+// Enter and Space work on everything that behaves like a button; Escape closes panels
+document.addEventListener('keydown', e=>{
+  if(e.key==='Escape'){ closeDrawer(); toggleMenu(false); return; }
+  const drawer = document.getElementById('drawer');
+  if(e.key==='Tab' && drawer.classList.contains('open')){
+    const items = [...drawer.querySelectorAll('button,[tabindex="0"]')];
+    const first = items[0], last = items[items.length-1];
+    if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
+    return;
+  }
+  if(e.key!=='Enter' && e.key!==' ') return;
+  const el = e.target.closest('[role=button],[role=checkbox]');
+  if(el && el===e.target && el.tagName!=='BUTTON'){ e.preventDefault(); el.dispatchEvent(new MouseEvent('click',{bubbles:true})); }
+});
+
+/* ---------------- REMEMBER THE PLAN ---------------- */
+// kept in this browser tab only: survives a refresh, gone when the tab is closed
+let restoring = true;
+function saveState(){
+  if(restoring) return;
+  try{
+    sessionStorage.setItem('tas-plan', JSON.stringify({
+      selectedTypes, activeSpace, plan, platformPref, platformOther, cart, cartRemoved, cartSig,
+      step: document.getElementById('step2').classList.contains('active') ? 2 : 1
+    }));
+  }catch(err){ /* storage blocked: the site still works, it just forgets on refresh */ }
+}
+function restoreState(){
+  try{
+    const s = JSON.parse(sessionStorage.getItem('tas-plan') || 'null');
+    if(s){
+      selectedTypes = s.selectedTypes.filter(t=>PLANS[t]);
+      plan = s.plan.filter(p=>selectedTypes.includes(p.space));
+      activeSpace = selectedTypes.includes(s.activeSpace) ? s.activeSpace : null;
+      platformPref = s.platformPref; platformOther = s.platformOther || '';
+      cart = s.cart.filter(c=>PRODUCTS.some(p=>p.id===c.id)); cartRemoved = s.cartRemoved; cartSig = s.cartSig;
+      document.querySelectorAll('#platformRow .radio-chip').forEach(c=>{
+        const on = c.dataset.platform===platformPref;
+        c.classList.toggle('on', on); c.setAttribute('aria-pressed', on);
+      });
+      const hub = document.getElementById('platformOtherInput');
+      hub.value = platformOther; hub.classList.toggle('show', platformPref==='hub');
+      syncTypeUI(); updatePlanSidebar();
+      if(s.step===2 && selectedTypes.length) goStep2();
+    }
+  }catch(err){ /* unreadable: start fresh */ }
+  restoring = false;
 }
 
 /* ---------------- BUILDER DATA ---------------- */
@@ -1292,7 +1367,7 @@ function renderPlanSVG(type) {
     const frame = z.shape === 'frame';
     const nm = z.name.replace(/&/g, '&amp;');
     const bx = z.bx !== undefined ? z.bx : z.x + z.w - 14, by = z.by !== undefined ? z.by : z.y + 14;
-    zs += `<g class="zone" id="zone-${zid}" data-zone="${zid}" data-name="${nm}">` +
+    zs += `<g class="zone" id="zone-${zid}" data-zone="${zid}" data-name="${nm}" role="button" tabindex="0" aria-label="${nm}: choose automations">` +
       `<rect class="hit${frame ? ' frame' : ''}" x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}"/>` +
       `<text class="zname" x="${z.lx}" y="${z.ly}" text-anchor="middle">${nm}</text>` +
       (z.dims === false || frame ? '' : `<text class="zdim" x="${z.lx}" y="${z.ly + 12}" text-anchor="middle">${dimTxt(z.w, z.h)}</text>`) +
@@ -1300,7 +1375,7 @@ function renderPlanSVG(type) {
       `<g class="badge"><circle cx="${bx}" cy="${by}" r="10"/><text id="count-${zid}" x="${bx}" y="${by + 4}" text-anchor="middle">0</text></g></g>`;
   });
   const [vx, vy, vw, vh] = p.vb;
-  return `<svg class="plan-svg" viewBox="${vx} ${vy} ${vw} ${vh}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${p.label} floor plan">` +
+  return `<svg class="plan-svg" viewBox="${vx} ${vy} ${vw} ${vh}" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="${p.label} floor plan">` +
     `<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="${INK}" stroke-opacity=".28" stroke-width="1.6"/></pattern></defs>` +
     `<rect x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="#fff"/>` +
     (p.ground || '') + `<g ${S_FIX}>${p.fix || ''}</g>` + `<g ${S_WALL}>${p.walls}</g>` + (p.ops ? `<g ${S_OPS}>${p.ops}</g>` : '') + zs + `</svg>`;
@@ -1328,8 +1403,10 @@ let platformPref = null; // 'apple' | 'android' | 'hub' | 'unsure' | 'none'
 let platformOther = '';
 
 function syncTypeUI(){
-  document.querySelectorAll('.type-card').forEach(c=>c.classList.toggle('selected', selectedTypes.includes(c.dataset.type)));
+  document.querySelectorAll('.type-card').forEach(c=>{ const on = selectedTypes.includes(c.dataset.type); c.classList.toggle('selected', on); c.setAttribute('aria-pressed', on); });
   document.getElementById('toStep2').disabled = selectedTypes.length===0;
+  updateResetBtn();
+  saveState();
 }
 function toggleType(t){
   const i = selectedTypes.indexOf(t);
@@ -1348,10 +1425,12 @@ function goStep2(){
   document.getElementById('step2').classList.add('active');
   renderTabs();
   renderPlan();
+  saveState();
 }
 function backToStep1(){
   document.getElementById('step2').classList.remove('active');
   document.getElementById('step1').classList.add('active');
+  saveState();
 }
 function renderTabs(){
   const wrap = document.getElementById('spaceTabs');
@@ -1370,10 +1449,28 @@ function renderTabs(){
   add.onclick = backToStep1;
   wrap.appendChild(add);
 }
-function switchSpace(t){ activeSpace = t; renderTabs(); renderPlan(); }
+function switchSpace(t){ activeSpace = t; renderTabs(); renderPlan(); saveState(); }
 function renderPlan(){
   document.getElementById('planWrap').innerHTML = renderPlanSVG(activeSpace);
   PLANS[activeSpace].zones.forEach(z=>updateZoneCount(activeSpace+'-'+z.id));
+  renderZoneList();
+}
+// the same rooms as a list of big buttons, for phones and tablets
+function renderZoneList(){
+  const wrap = document.getElementById('zoneList');
+  wrap.innerHTML = '';
+  PLANS[activeSpace].zones.forEach(z=>{
+    const id = activeSpace+'-'+z.id;
+    const n = plan.filter(p=>p.zoneId===id).length;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.zone = id;
+    b.className = n ? 'on' : '';
+    b.textContent = z.name;
+    if(n){ const c = document.createElement('span'); c.className = 'plan-count-badge'; c.textContent = n; b.appendChild(c); }
+    b.onclick = ()=>openDrawer(id, SPACE_LABELS[activeSpace]+' · '+z.name, z.name);
+    wrap.appendChild(b);
+  });
 }
 document.getElementById('planWrap').addEventListener('click', e=>{
   const z = e.target.closest('.zone');
@@ -1390,6 +1487,9 @@ function openDrawer(zoneId, zoneName, shortName){
     const chip = document.createElement('div');
     chip.className = 'opt-chip' + (isOn?' on':'');
     chip.id = 'chip-'+zoneId+'-'+opt.id;
+    chip.setAttribute('role','checkbox');
+    chip.setAttribute('aria-checked', isOn);
+    chip.tabIndex = 0;
     chip.innerHTML = `<div class="oc-left">
         <div class="oc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#7e9130" stroke-width="2"><path d="${opt.icon}"/></svg></div>
         <div><div style="font-weight:600;font-size:.88rem;">${opt.name}</div><small>${opt.desc}</small></div>
@@ -1400,18 +1500,28 @@ function openDrawer(zoneId, zoneName, shortName){
   });
   document.getElementById('drawer').classList.add('open');
   document.getElementById('drawerBackdrop').classList.add('open');
+  document.querySelector('.drawer-close').focus();
 }
 function closeDrawer(){
+  const wasOpen = document.getElementById('drawer').classList.contains('open');
   document.getElementById('drawer').classList.remove('open');
   document.getElementById('drawerBackdrop').classList.remove('open');
+  // put the keyboard back where it was: the room on the drawing, or its button in the list
+  if(wasOpen && activeZone){
+    const list = document.querySelector('#zoneList [data-zone="'+activeZone.id+'"]');
+    const el = list && list.offsetParent ? list : document.getElementById('zone-'+activeZone.id);
+    if(el) el.focus({preventScroll:true});
+  }
 }
 function toggleOption(zoneId, zoneName, opt){
   const idx = plan.findIndex(p=>p.zoneId===zoneId && p.optId===opt.id);
   if(idx>-1){ plan.splice(idx,1); } else { plan.push({zoneId, zoneName, optId:opt.id, optName:opt.name, space:activeSpace}); }
-  document.getElementById('chip-'+zoneId+'-'+opt.id).classList.toggle('on');
+  const chip = document.getElementById('chip-'+zoneId+'-'+opt.id);
+  chip.setAttribute('aria-checked', chip.classList.toggle('on'));
   updateZoneCount(zoneId);
   updatePlanSidebar();
   renderTabs();
+  renderZoneList();
 }
 function updateZoneCount(zoneId){
   const count = plan.filter(p=>p.zoneId===zoneId).length;
@@ -1435,6 +1545,39 @@ function updatePlanSidebar(){
     });
   }
   document.getElementById('buildCompleteBtn').disabled = plan.length===0;
+  updateResetBtn();
+  saveState();
+}
+
+/* ---------------- START OVER ---------------- */
+function updateResetBtn(){
+  const hasWork = plan.length>0 || selectedTypes.length>0 || platformPref!==null;
+  document.getElementById('resetPlanBtn').style.display = hasWork ? '' : 'none';
+}
+// clears everything the visitor chose: spaces, automations, hub answer, cart and the scope text built from the plan
+function startOver(){
+  if((plan.length>0 || cart.length>0) && !confirm('Start over? This clears your plan and your quote list.')) return;
+  plan = [];
+  selectedTypes = [];
+  activeSpace = null;
+  activeZone = null;
+  platformPref = null;
+  platformOther = '';
+  cart = [];
+  storeFilterTag = 'all';
+  cartRemoved = [];
+  cartSig = '';
+  document.querySelectorAll('#platformRow .radio-chip').forEach(c=>{ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+  const hubInput = document.getElementById('platformOtherInput');
+  hubInput.value = '';
+  hubInput.classList.remove('show');
+  document.getElementById('scopeTextarea').value = '';
+  lastAutoScope = '';
+  closeDrawer();
+  syncTypeUI();
+  updatePlanSidebar();
+  backToStep1();
+  showPage('customize');
 }
 
 function buildComplete(){
@@ -1445,19 +1588,23 @@ function buildComplete(){
 document.addEventListener('click', function(e){
   if(e.target.classList.contains('radio-chip') && e.target.dataset.group){
     const group = e.target.dataset.group;
-    document.querySelectorAll('.radio-chip[data-group="'+group+'"]').forEach(c=>c.classList.remove('on'));
+    document.querySelectorAll('.radio-chip[data-group="'+group+'"]').forEach(c=>{ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
     e.target.classList.add('on');
+    e.target.setAttribute('aria-pressed','true');
   }
   if(e.target.classList.contains('radio-chip') && e.target.dataset.platform){
-    document.querySelectorAll('#platformRow .radio-chip').forEach(c=>c.classList.remove('on'));
+    document.querySelectorAll('#platformRow .radio-chip').forEach(c=>{ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
     e.target.classList.add('on');
+    e.target.setAttribute('aria-pressed','true');
     platformPref = e.target.dataset.platform;
     const otherInput = document.getElementById('platformOtherInput');
     if(otherInput) otherInput.classList.toggle('show', platformPref==='hub');
+    updateResetBtn();
+    saveState();
   }
 });
 document.addEventListener('input', function(e){
-  if(e.target.id==='platformOtherInput'){ platformOther = e.target.value; }
+  if(e.target.id==='platformOtherInput'){ platformOther = e.target.value; saveState(); }
 });
 const PLATFORM_LABELS = {apple:'Apple HomeKit', android:'Google / Android Home', hub:'Existing hub', unsure:'Not sure yet', none:'No existing platform'};
 function buildSummaryText(){
@@ -1473,106 +1620,141 @@ function buildSummaryText(){
   }
   return [itemsText, platformText].filter(Boolean).join(' · ');
 }
+let lastAutoScope = ''; // what we last filled in, so a visitor's own wording is never overwritten
 function refreshConsultSummary(){
   document.getElementById('consultSummaryText').textContent = buildSummaryText();
   const ta = document.getElementById('scopeTextarea');
-  if(plan.length>0){ ta.value = 'Please automate the following — ' + buildSummaryText(); }
+  if(ta.value==='' || ta.value===lastAutoScope){
+    lastAutoScope = plan.length>0 ? 'Please automate the following — ' + buildSummaryText() : '';
+    ta.value = lastAutoScope;
+  }
 }
-const origShowPage = showPage;
-showPage = function(id){
-  origShowPage(id);
-  if(id==='consultation') refreshConsultSummary();
-};
+function showConsultForm(){
+  document.getElementById('consultFormCard').style.display = '';
+  document.getElementById('confirmBox').classList.remove('show');
+}
+
+/* ---------------- WHATSAPP ENQUIRIES ---------------- */
+const WHATSAPP_NUMBER = '27825128556'; // country code first, no + or leading 0
+function openWhatsApp(lines){
+  const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(lines.filter(Boolean).join('\n'));
+  window.open(url, '_blank', 'noopener');
+  return url;
+}
 function submitConsult(e){
   e.preventDefault();
-  document.getElementById('consultFormCard').style.display='none';
+  const v = id => document.getElementById(id).value.trim();
+  const contact = document.querySelector('.radio-chip.on[data-group="contact"]');
+  const line = (label, value) => value ? '*'+label+':* '+value : '';
+  const url = openWhatsApp([
+    'Hi, I\'d like to book a consultation.',
+    line('Name', v('cName')), line('Phone', v('cPhone')), line('Email', v('cEmail')),
+    line('Property', v('cType')), line('Area', v('cArea')), line('Budget', v('cBudget')), line('Timeline', v('cTime')),
+    line('Contact me by', contact ? contact.textContent : ''),
+    line('Project', v('scopeTextarea')), line('Notes', v('cNotes'))
+  ]);
+  document.getElementById('waAgain').href = url;
+  document.getElementById('consultFormCard').style.display = 'none';
   document.getElementById('confirmBox').classList.add('show');
+  window.scrollTo({top:0,behavior:'instant'});
+}
+function submitQuick(e){
+  e.preventDefault();
+  openWhatsApp(['Hi, this is ' + document.getElementById('qName').value.trim() + '.', document.getElementById('qMsg').value.trim()]);
+  document.getElementById('quickNote').textContent = 'WhatsApp should have opened with your message. Press Send there so that we receive it.';
 }
 
 /* ---------------- STORE ---------------- */
 const PRODUCTS = [
-  {id:'p1', name:'Smart LED Bulb 4-Pack', tag:'lighting', price:899, desc:'Dimmable, app + voice control.'},
-  {id:'p2', name:'Scene Wall Switch', tag:'lighting', price:649, desc:'Retrofit switch with scene presets.'},
-  {id:'p3', name:'HD Outdoor Camera', tag:'security', price:1899, desc:'Night vision, motion alerts.'},
-  {id:'p4', name:'Video Doorbell', tag:'security', price:2199, desc:'See and speak to visitors remotely.'},
-  {id:'p5', name:'Smart Door Lock', tag:'locks', price:2599, desc:'PIN, app and key fob entry.'},
-  {id:'p6', name:'Gate Motor Controller', tag:'locks', price:3299, desc:'Remote + app-controlled gate motor.'},
-  {id:'p7', name:'Smart Thermostat', tag:'climate', price:2799, desc:'Learns your schedule, saves energy.'},
-  {id:'p8', name:'AC Smart Controller', tag:'climate', price:999, desc:'Retrofits most AC/split units.'},
-  {id:'p9', name:'Irrigation Controller (8-zone)', tag:'irrigation', price:2399, desc:'Weather-aware watering schedules.'},
-  {id:'p10', name:'Soil Moisture Sensor', tag:'irrigation', price:459, desc:'Waters only when needed.'},
-  {id:'p11', name:'Motorised Blind Kit', tag:'blinds', price:1799, desc:'Fits most existing blinds.'},
-  {id:'p12', name:'Universal Smart Hub + Voice Assistant', tag:'voice', price:1499, desc:'Central control for your whole plan, works with most brands.'},
-  {id:'p13', name:'Energy Monitoring Plug', tag:'energy', price:399, desc:'Per-device usage tracking.'},
-  {id:'p14', name:'Whole-home Energy Monitor', tag:'energy', price:2999, desc:'Real-time household consumption.'},
-  {id:'p15', name:'Apple HomeKit Hub (Bridge)', tag:'voice', price:1899, desc:'Native Apple Home &amp; Siri control.'},
-  {id:'p16', name:'Google Nest Hub', tag:'voice', price:1699, desc:'Native Google Home &amp; Assistant control.'},
+  {id:'p1', name:'Smart LED Bulb 4-Pack', tag:'lighting', desc:'Dimmable, app + voice control.'},
+  {id:'p2', name:'Scene Wall Switch', tag:'lighting', desc:'Retrofit switch with scene presets.'},
+  {id:'p3', name:'HD Outdoor Camera', tag:'security', desc:'Night vision, motion alerts.'},
+  {id:'p4', name:'Video Doorbell', tag:'security', desc:'See and speak to visitors remotely.'},
+  {id:'p5', name:'Smart Door Lock', tag:'locks', desc:'PIN, app and key fob entry.'},
+  {id:'p6', name:'Gate Motor Controller', tag:'locks', desc:'Remote + app-controlled gate motor.'},
+  {id:'p7', name:'Smart Thermostat', tag:'climate', desc:'Learns your schedule, saves energy.'},
+  {id:'p8', name:'AC Smart Controller', tag:'climate', desc:'Retrofits most AC/split units.'},
+  {id:'p9', name:'Irrigation Controller (8-zone)', tag:'irrigation', desc:'Weather-aware watering schedules.'},
+  {id:'p10', name:'Soil Moisture Sensor', tag:'irrigation', desc:'Waters only when needed.'},
+  {id:'p11', name:'Motorised Blind Kit', tag:'blinds', desc:'Fits most existing blinds.'},
+  {id:'p12', name:'Universal Smart Hub + Voice Assistant', tag:'voice', desc:'Central control for your whole plan, works with most brands.'},
+  {id:'p13', name:'Energy Monitoring Plug', tag:'energy', desc:'Per-device usage tracking.'},
+  {id:'p14', name:'Whole-home Energy Monitor', tag:'energy', desc:'Real-time household consumption.'},
+  {id:'p15', name:'Apple HomeKit Hub (Bridge)', tag:'voice', desc:'Native Apple Home &amp; Siri control.'},
+  {id:'p16', name:'Google Nest Hub', tag:'voice', desc:'Native Google Home &amp; Assistant control.'},
 ];
-let cart = []; // {id, qty}
+let cart = [];        // {id, qty, auto} — auto: added from the plan, and not changed by the visitor
+let cartRemoved = []; // suggestions the visitor took out, so they don't come back
+let cartSig = '';     // the plan that the suggestions were made from
 let storeFilterTag = 'all';
-let hubSeeded = false;
-let recommendedHubId = null;
+
+function recommendedHub(){
+  return {apple:'p15', android:'p16', unsure:'p12', none:'p12'}[platformPref] || null;
+}
+// which product suits an automation in a given room
+function productFor(item){
+  const z = item.zoneId;
+  const gate = /-(garage|bay|drive|driveway|parking|perimeter|loading)$/.test(z);
+  switch(item.optId){
+    case 'locks': return gate ? 'p6' : 'p5';
+    case 'security': return /-(entry|reception)$/.test(z) ? 'p4' : 'p3';
+    case 'energy': return /-(utility|server|energy)$/.test(z) ? 'p14' : 'p13';
+    case 'voice': return platformPref==='hub' ? null : (recommendedHub() || 'p12');
+    default: return (PRODUCTS.find(p=>p.tag===item.optId)||{}).id || null;
+  }
+}
+const ONE_PER_PROPERTY = ['p9','p12','p14','p15','p16']; // controllers and hubs serve many rooms
+// bring the suggestions in line with the plan whenever the plan has changed; the visitor's own changes stay
+function syncCartWithPlan(){
+  const sig = JSON.stringify([plan.map(p=>p.zoneId+p.optId), platformPref]);
+  if(sig===cartSig) return;
+  cartSig = sig;
+  const want = {};
+  plan.forEach(p=>{ const id = productFor(p); if(id) want[id] = ONE_PER_PROPERTY.includes(id) ? 1 : (want[id]||0)+1; });
+  if(plan.length && recommendedHub()) want[recommendedHub()] = 1;
+  cart = cart.filter(c=>!c.auto);
+  Object.keys(want).forEach(id=>{
+    if(!cartRemoved.includes(id) && !cart.some(c=>c.id===id)) cart.push({id, qty:want[id], auto:true});
+  });
+}
 
 function renderStore(){
+  syncCartWithPlan();
   const usedTags = [...new Set(plan.map(p=>p.optId))];
-  let intro = plan.length>0
-    ? "Based on your plan, we've filtered products for: " + [...new Set(plan.map(p=>p.optName))].join(', ') + '.'
-    : "Browse everything — or head back and build a plan to auto-filter this page.";
-
-  // seed cart once from plan — quantity matches how many zones each automation was selected for
-  if(cart.length===0 && plan.length>0){
-    usedTags.forEach(tag=>{
-      const match = PRODUCTS.find(p=>p.tag===tag);
-      const zoneCount = plan.filter(p=>p.optId===tag).length;
-      if(match) cart.push({id:match.id, qty: Math.max(1, zoneCount)});
-    });
-  }
-
-  // recommend a hub based on their platform answer — once
-  if(!hubSeeded){
-    hubSeeded = true;
-    if(platformPref==='apple') recommendedHubId = 'p15';
-    else if(platformPref==='android') recommendedHubId = 'p16';
-    else if(platformPref==='unsure' || platformPref==='none') recommendedHubId = 'p12';
-    // 'hub' (they already have one) or unanswered: don't add anything
-    if(recommendedHubId && !cart.some(c=>c.id===recommendedHubId)){
-      cart.push({id:recommendedHubId, qty:1});
-    }
-  }
-  if(recommendedHubId){
-    intro += " We've also added a recommended hub based on your platform answer — remove it anytime if you don't need it.";
-  }
-  document.getElementById('storeIntro').textContent = intro;
+  document.getElementById('storeIntro').textContent = plan.length>0
+    ? 'We\'ve started a quote list from your plan: ' + [...new Set(plan.map(p=>p.optName))].join(', ') + '. Change anything you like, then ask us for a quote.'
+    : 'Pick what you\'re interested in and ask us for a quote — or build a plan first and we\'ll suggest products for it.';
 
   // filters
   const filters = document.getElementById('storeFilters');
-  const allTags = ['all', ...new Set(PRODUCTS.map(p=>p.tag))];
   filters.innerHTML = '';
-  allTags.forEach(t=>{
+  ['all', ...new Set(PRODUCTS.map(p=>p.tag))].forEach(t=>{
     const chip = document.createElement('button');
-    chip.className = 'filter-chip' + (storeFilterTag===t?' on':'') + (usedTags.includes(t)&&t!=='all' ? '' : '');
+    chip.className = 'filter-chip' + (storeFilterTag===t?' on':'');
+    chip.setAttribute('aria-pressed', storeFilterTag===t);
     chip.textContent = t==='all' ? 'All' : OPTIONS.find(o=>o.id===t)?.name || t;
     chip.onclick = ()=>{ storeFilterTag = t; renderStore(); };
     filters.appendChild(chip);
   });
 
-  // product grid — prioritise matched products first
+  // product grid — matched products first
   const grid = document.getElementById('prodGrid');
   grid.innerHTML = '';
   let list = PRODUCTS.filter(p=> storeFilterTag==='all' ? true : p.tag===storeFilterTag);
   list = [...list].sort((a,b)=> (usedTags.includes(b.tag)?1:0) - (usedTags.includes(a.tag)?1:0));
   list.forEach(p=>{
     const inCart = cart.some(c=>c.id===p.id);
+    const opt = OPTIONS.find(o=>o.id===p.tag);
     const card = document.createElement('div');
     card.className = 'prod-card';
-    card.innerHTML = `<div class="prod-img"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="${OPTIONS.find(o=>o.id===p.tag)?.icon||''}"/></svg></div>
+    card.innerHTML = `<div class="prod-img"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="${opt?.icon||''}"/></svg></div>
       <div class="prod-body">
-        <span class="tag">${p.id===recommendedHubId ? 'Recommended for your setup' : (usedTags.includes(p.tag)?'Matches your plan':OPTIONS.find(o=>o.id===p.tag)?.name||p.tag)}</span>
+        <span class="tag">${plan.length && p.id===recommendedHub() ? 'Suggested for your setup' : (usedTags.includes(p.tag)?'Matches your plan':opt?.name||p.tag)}</span>
         <h4>${p.name}</h4>
         <p class="pdesc">${p.desc}</p>
         <div class="prod-foot">
-          <span class="price">R ${p.price.toLocaleString()}</span>
-          <button class="add-btn ${inCart?'added':''}" onclick="toggleCart('${p.id}')">${inCart?'Added ✓':'Add to cart'}</button>
+          <span class="ask-price">Price on quote</span>
+          <button class="add-btn ${inCart?'added':''}" aria-label="${inCart?'Remove':'Add'} ${p.name}" onclick="toggleCart('${p.id}')">${inCart?'Added ✓':'Add to quote'}</button>
         </div>
       </div>`;
     grid.appendChild(card);
@@ -1580,56 +1762,50 @@ function renderStore(){
 
   renderCart();
 }
+function removeFromCart(id){
+  cart = cart.filter(c=>c.id!==id);
+  if(!cartRemoved.includes(id)) cartRemoved.push(id);
+}
 function toggleCart(id){
-  const idx = cart.findIndex(c=>c.id===id);
-  if(idx>-1) cart.splice(idx,1); else cart.push({id, qty:1});
+  if(cart.some(c=>c.id===id)) removeFromCart(id);
+  else { cart.push({id, qty:1, auto:false}); cartRemoved = cartRemoved.filter(x=>x!==id); }
   renderStore();
 }
 function changeQty(id, delta){
   const item = cart.find(c=>c.id===id);
   if(!item) return;
   item.qty += delta;
-  if(item.qty<=0) cart = cart.filter(c=>c.id!==id);
+  item.auto = false;
+  if(item.qty<=0) removeFromCart(id);
   renderStore();
 }
 function renderCart(){
   const wrap = document.getElementById('cartItems');
-  const empty = document.getElementById('cartEmpty');
-  const countBadge = document.getElementById('cartCount');
-  countBadge.textContent = cart.reduce((s,c)=>s+c.qty,0);
+  document.getElementById('cartCount').textContent = cart.reduce((s,c)=>s+c.qty,0);
+  document.getElementById('cartEmpty').style.display = cart.length ? 'none' : 'block';
+  document.getElementById('quoteBtn').disabled = cart.length===0;
   wrap.innerHTML = '';
-  if(cart.length===0){ empty.style.display='block'; }
-  else { empty.style.display='none';
-    cart.forEach(c=>{
-      const p = PRODUCTS.find(pr=>pr.id===c.id);
-      const row = document.createElement('div');
-      row.className = 'cart-item';
-      row.innerHTML = `<span>${p.name}</span>
-        <span class="qty">
-          <button onclick="changeQty('${p.id}',-1)">−</button>${c.qty}<button onclick="changeQty('${p.id}',1)">+</button>
-        </span>`;
-      wrap.appendChild(row);
-    });
-  }
-  const total = cart.reduce((s,c)=> s + (PRODUCTS.find(p=>p.id===c.id)?.price||0)*c.qty, 0);
-  document.getElementById('cartTotal').textContent = 'R ' + total.toLocaleString();
+  cart.forEach(c=>{
+    const p = PRODUCTS.find(pr=>pr.id===c.id);
+    const row = document.createElement('div');
+    row.className = 'cart-item';
+    row.innerHTML = `<span>${p.name}</span>
+      <span class="qty">
+        <button aria-label="One less ${p.name}" onclick="changeQty('${p.id}',-1)">−</button>${c.qty}<button aria-label="One more ${p.name}" onclick="changeQty('${p.id}',1)">+</button>
+      </span>`;
+    wrap.appendChild(row);
+  });
+  saveState();
+}
+function requestQuote(){
+  if(!cart.length) return;
+  const items = cart.map(c=>'• '+c.qty+' × '+PRODUCTS.find(p=>p.id===c.id).name);
+  openWhatsApp(['Hi, please quote me for:', ...items, plan.length ? '\n*My plan:* '+buildSummaryText() : '']);
 }
 
-/* ---------------- AI WIDGET (front-end demo only) ---------------- */
-function toggleAI(){ document.getElementById('aiPanel').classList.toggle('open'); }
-function aiReply(kind){
-  const body = document.getElementById('aiBody');
-  const answers = {
-    start: "For most homes: entrance security and living-area lighting first — highest daily impact, fastest to install. Garden irrigation is a close second if water saving matters to you.",
-    budget: "Rough ranges for a 3-bed house: lighting + hub from ~R8,000, adding security cameras + smart lock brings it to ~R20,000–R35,000, full whole-home setup R60,000+. Final pricing is confirmed after consultation.",
-    compat: "Not necessarily — most of our recommended gear works through one hub via Wi-Fi/Zigbee. We flag any compatibility issues automatically when you build your plan."
-  };
-  const msg = document.createElement('div');
-  msg.className = 'ai-msg';
-  msg.textContent = answers[kind];
-  body.appendChild(msg);
-  body.scrollTop = body.scrollHeight;
-}
+/* ---------------- START ---------------- */
+restoreState();
+renderPage(pageFromAddress());
 </script>
 </body>
 </html>
