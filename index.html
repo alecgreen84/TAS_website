@@ -784,6 +784,7 @@ footer.site li a:hover{color:var(--olive);}
       <p class="sub">Everything you add across zones lands here.</p>
       <ul class="plan-list" id="planList"></ul>
       <div class="plan-empty" id="planEmpty">No automations added yet — click a zone to start.</div>
+      <button class="btn btn-ghost" id="resetPlanBtn" style="display:none;width:100%;margin-top:16px;padding:10px 16px;font-size:.85rem;" onclick="startOver()">↺ Start over</button>
     </aside>
   </div>
 </main>
@@ -801,6 +802,7 @@ footer.site li a:hover{color:var(--olive);}
             <button class="btn btn-accent" onclick="showPage('consultation')">Book My Free Consultation</button>
           </div>
           <p style="margin-top:14px;font-size:.8rem;color:#b9bcae;">Online plan review &amp; phone/video consultation: free. On-site design visits from R950 — fully credited to your project if you proceed.</p>
+          <button style="margin-top:14px;background:none;color:#d7d9cf;font-size:.85rem;text-decoration:underline;padding:6px 0;" onclick="startOver()">↺ Start over with a new plan</button>
         </div>
         <div class="split-visual">
           <svg viewBox="0 0 24 24" width="90" height="90" fill="none" stroke="#9caf3a" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
@@ -1330,6 +1332,7 @@ let platformOther = '';
 function syncTypeUI(){
   document.querySelectorAll('.type-card').forEach(c=>c.classList.toggle('selected', selectedTypes.includes(c.dataset.type)));
   document.getElementById('toStep2').disabled = selectedTypes.length===0;
+  updateResetBtn();
 }
 function toggleType(t){
   const i = selectedTypes.indexOf(t);
@@ -1435,6 +1438,38 @@ function updatePlanSidebar(){
     });
   }
   document.getElementById('buildCompleteBtn').disabled = plan.length===0;
+  updateResetBtn();
+}
+
+/* ---------------- START OVER ---------------- */
+function updateResetBtn(){
+  const hasWork = plan.length>0 || selectedTypes.length>0 || platformPref!==null;
+  document.getElementById('resetPlanBtn').style.display = hasWork ? '' : 'none';
+}
+// clears everything the visitor chose: spaces, automations, hub answer, cart and the scope text built from the plan
+function startOver(){
+  if((plan.length>0 || cart.length>0) && !confirm('Start over? This clears your plan and your cart.')) return;
+  plan = [];
+  selectedTypes = [];
+  activeSpace = null;
+  activeZone = null;
+  platformPref = null;
+  platformOther = '';
+  cart = [];
+  storeFilterTag = 'all';
+  hubSeeded = false;
+  recommendedHubId = null;
+  document.querySelectorAll('#platformRow .radio-chip').forEach(c=>c.classList.remove('on'));
+  const hubInput = document.getElementById('platformOtherInput');
+  hubInput.value = '';
+  hubInput.classList.remove('show');
+  const scope = document.getElementById('scopeTextarea');
+  scope.value = scope.defaultValue;
+  closeDrawer();
+  syncTypeUI();
+  updatePlanSidebar();
+  backToStep1();
+  showPage('customize');
 }
 
 function buildComplete(){
@@ -1454,6 +1489,7 @@ document.addEventListener('click', function(e){
     platformPref = e.target.dataset.platform;
     const otherInput = document.getElementById('platformOtherInput');
     if(otherInput) otherInput.classList.toggle('show', platformPref==='hub');
+    updateResetBtn();
   }
 });
 document.addEventListener('input', function(e){
