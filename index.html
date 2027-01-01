@@ -442,6 +442,30 @@ footer.site li a:hover{color:var(--olive);}
 .legal p,.legal li{font-size:.95rem;color:var(--ink-soft);margin-bottom:10px;}
 .legal ul{padding-left:20px;}
 .legal a,.consent a{text-decoration:underline;color:#5f6e22;}
+.ai-band{background:linear-gradient(120deg,#1b1c1a,#2b2d26 60%,#3a3f2d);color:var(--white);border-radius:24px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;}
+.ai-band h2{font-size:1.9rem;font-weight:800;margin-top:8px;}
+.ai-band p.desc{color:#d7d9cf;margin-top:12px;max-width:560px;}
+.ai-fab{position:fixed;bottom:22px;right:22px;z-index:150;background:var(--ink);color:var(--white);border-radius:999px;padding:14px 20px;
+  display:flex;align-items:center;gap:9px;font-weight:600;font-size:.9rem;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.18);}
+.ai-fab svg{width:20px;height:20px;stroke:var(--olive);}
+.ai-panel{position:fixed;bottom:22px;right:22px;z-index:300;width:380px;max-width:calc(100vw - 24px);height:560px;max-height:calc(100dvh - 44px);
+  background:var(--white);border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid var(--line);display:none;flex-direction:column;overflow:hidden;}
+.ai-panel.open{display:flex;}
+.ai-head{background:var(--ink);color:var(--white);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;}
+.ai-head span{display:block;font-size:.76rem;color:#c9ccbd;}
+.ai-head button{background:none;color:inherit;font-size:1.2rem;width:40px;height:40px;}
+.ai-body{flex:1;overflow-y:auto;padding:16px 18px;display:flex;flex-direction:column;gap:10px;}
+.ai-msg{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:10px 13px;font-size:.9rem;white-space:pre-wrap;overflow-wrap:anywhere;margin-right:24px;}
+.ai-msg.me{background:var(--olive-light);border-color:#d7e2b0;margin:0 0 0 40px;}
+.ai-msg a{text-decoration:underline;font-weight:600;}
+.ai-quick{display:flex;flex-wrap:wrap;gap:6px;}
+.ai-quick button{background:var(--white);border:1.5px solid var(--line);border-radius:999px;padding:8px 13px;font-size:.82rem;font-weight:600;text-align:left;color:var(--ink);}
+.ai-form{display:flex;gap:8px;padding:12px 14px 8px;border-top:1px solid var(--line);}
+.ai-form textarea{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:1rem;resize:none;height:46px;background:var(--cream);}
+.ai-form .btn{padding:10px 18px;}
+.ai-foot{padding:0 16px 12px;font-size:.74rem;color:var(--gray);}
+.ai-foot button{background:none;color:#5f6e22;font-weight:700;text-decoration:underline;font-size:.8rem;padding:4px 0;}
+.ai-foot a{text-decoration:underline;}
 .zone-list{display:none;}
 .menu-btn{display:none;background:none;width:44px;height:44px;border-radius:10px;align-items:center;justify-content:center;color:var(--ink);}
 .menu-btn svg{width:26px;height:26px;stroke:currentColor;}
@@ -674,6 +698,19 @@ footer.site li a:hover{color:var(--olive);}
         </div>
       </div>
       <p style="margin-top:22px;font-size:.8rem;color:var(--gray);max-width:720px;">Design fee terms (crediting window and exclusions) are confirmed in writing when you book an on-site visit. This overview is for information only and isn't a binding quote.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="ai-band">
+        <div>
+          <p class="eyebrow" style="color:var(--olive);">AI advisor</p>
+          <h2>Not sure where to start? Ask.</h2>
+          <p class="desc">Our AI advisor can suggest what to automate first and explain how things work, any time of day. It can make mistakes, so our team checks everything before we quote.</p>
+        </div>
+        <button class="btn btn-accent" onclick="openAI()">Ask the AI advisor</button>
+      </div>
     </div>
   </section>
 
@@ -944,6 +981,8 @@ footer.site li a:hover{color:var(--olive);}
     <p>You choose what to send. Without a way to reach you, we can't respond to your enquiry.</p>
     <h2>How enquiries reach us</h2>
     <p>Our forms put your details into a WhatsApp message on your own device. This website doesn't keep a copy, and we receive nothing until you press Send. WhatsApp handles the message under its own privacy policy.</p>
+    <h2>The AI advisor</h2>
+    <p>If you use the AI advisor, your questions, recent chat and automation plan go through Netlify to Anthropic, the company that provides the AI, to produce an answer. This website doesn't save the chat. Please don't include personal details in your questions.</p>
     <h2>What stays in your browser</h2>
     <p>Your automation plan and quote list are kept in your browser tab so a refresh doesn't lose them. They are removed when you close the tab or choose "Start over". We don't use advertising or tracking cookies.</p>
     <h2>Other companies involved</h2>
@@ -951,6 +990,7 @@ footer.site li a:hover{color:var(--olive);}
       <li>Netlify hosts this website and may log technical details such as your IP address.</li>
       <li>Google supplies the fonts on this site, so your browser contacts Google when a page loads.</li>
       <li>WhatsApp carries your enquiry.</li>
+      <li>Anthropic answers questions to the AI advisor.</li>
     </ul>
     <p>These companies may process information outside South Africa. We may also share the details a supplier or installer needs to do your job.</p>
     <h2>How long we keep it</h2>
@@ -971,6 +1011,8 @@ footer.site li a:hover{color:var(--olive);}
     <p>These terms apply when you use this website, run by The Automation Station, 519 View Street, Rietvalleirand, 0174, <a href="tel:+27825128556">082 512 8556</a>.</p>
     <h2>Planning tools</h2>
     <p>The plan builder, floor plans and product suggestions are a starting point. They aren't drawings of your property or a design, and they don't confirm that an item will suit your home or work with what you already have. We check that with you before quoting.</p>
+    <h2>AI advisor</h2>
+    <p>The AI advisor gives general information and can be wrong. It can't quote, agree to anything for us or replace advice from a qualified person. Don't rely on it for electrical or safety decisions.</p>
     <h2>Products and quotes</h2>
     <p>You can't buy anything on this website. A quote list or enquiry is a request, not an order. There is an agreement between us only once you accept a written quote, and that quote sets out the price, items, work, warranty and payment terms.</p>
     <h2>On-site design visits</h2>
@@ -1009,6 +1051,33 @@ footer.site li a:hover{color:var(--olive);}
     <span>Smart Homes. Professionally Engineered.</span>
   </div>
 </footer>
+
+<!-- ============== AI ADVISOR ============== -->
+<button class="ai-fab" id="aiFab" onclick="openAI()">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>Ask AI
+</button>
+<div class="ai-panel" id="aiPanel" role="dialog" aria-label="AI advisor">
+  <div class="ai-head">
+    <div><b>AI advisor</b><span>An AI, not a person. It can make mistakes.</span></div>
+    <button aria-label="Close" onclick="closeAI()">✕</button>
+  </div>
+  <div class="ai-body" id="aiBody" aria-live="polite">
+    <div class="ai-msg">Hi! Ask me what to automate first, how something works, or what might suit your property.</div>
+    <div class="ai-quick" id="aiQuick">
+      <button onclick="askAI(this.textContent)">Where should I start in a 3-bedroom house?</button>
+      <button onclick="askAI(this.textContent)">What keeps working in a power cut?</button>
+      <button onclick="askAI(this.textContent)">Do my devices need to be the same brand?</button>
+    </div>
+  </div>
+  <form class="ai-form" onsubmit="event.preventDefault();askAI(document.getElementById('aiInput').value)">
+    <textarea id="aiInput" aria-label="Your question" placeholder="Type your question" maxlength="600" rows="1"></textarea>
+    <button class="btn btn-primary" id="aiSend" type="submit">Send</button>
+  </form>
+  <div class="ai-foot">
+    <button id="aiHandoff" type="button" style="display:none;" onclick="handOffChat()">Send this chat to our team on WhatsApp</button>
+    <div>Please don't share personal details here. <a href="#/privacy">Privacy policy</a></div>
+  </div>
+</div>
 
 <!-- ============== DRAWER (zone automation options) ============== -->
 <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
@@ -1057,7 +1126,7 @@ function toggleMenu(open){
 }
 // Enter and Space work on everything that behaves like a button; Escape closes panels
 document.addEventListener('keydown', e=>{
-  if(e.key==='Escape'){ closeDrawer(); toggleMenu(false); return; }
+  if(e.key==='Escape'){ closeAI(); closeDrawer(); toggleMenu(false); return; }
   const drawer = document.getElementById('drawer');
   if(e.key==='Tab' && drawer.classList.contains('open')){
     const items = [...drawer.querySelectorAll('button,[tabindex="0"]')];
@@ -1802,6 +1871,79 @@ function requestQuote(){
   const items = cart.map(c=>'• '+c.qty+' × '+PRODUCTS.find(p=>p.id===c.id).name);
   openWhatsApp(['Hi, please quote me for:', ...items, plan.length ? '\n*My plan:* '+buildSummaryText() : '']);
 }
+
+/* ---------------- AI ADVISOR ---------------- */
+// answers come from netlify/functions/advisor.mjs
+let aiChat = []; // {role:'user'|'assistant', text}, gone when the page is closed or refreshed
+let aiBusy = false;
+function openAI(){
+  document.getElementById('aiPanel').classList.add('open');
+  document.getElementById('aiFab').style.display = 'none';
+  document.getElementById('aiInput').focus();
+}
+function closeAI(){
+  const panel = document.getElementById('aiPanel');
+  if(!panel.classList.contains('open')) return;
+  panel.classList.remove('open');
+  document.getElementById('aiFab').style.display = '';
+  document.getElementById('aiFab').focus();
+}
+function addAIMessage(text, mine){
+  const body = document.getElementById('aiBody');
+  const el = document.createElement('div');
+  el.className = 'ai-msg' + (mine ? ' me' : '');
+  el.textContent = text; // as text, never as HTML
+  body.appendChild(el);
+  // show a question at the bottom, and a long answer from its first line
+  body.scrollTop = mine ? body.scrollHeight : el.offsetTop - body.offsetTop - 12;
+  return el;
+}
+async function askAI(question){
+  question = question.trim();
+  if(!question || aiBusy) return;
+  aiBusy = true;
+  const input = document.getElementById('aiInput'), send = document.getElementById('aiSend');
+  input.value = '';
+  send.disabled = true;
+  document.getElementById('aiQuick').style.display = 'none';
+  addAIMessage(question, true);
+  const wait = addAIMessage('Thinking…');
+  const messages = [...aiChat, {role:'user', text:question}];
+  let problem = '';
+  try{
+    const res = await fetch('/api/advisor', {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({messages, plan: plan.length ? buildSummaryText() : ''}),
+      signal: AbortSignal.timeout(25000)
+    });
+    if(res.status===429) problem = 'That\'s a lot of questions at once. Please wait a minute and try again';
+    else if(!res.ok) throw new Error(res.status);
+    else {
+      const text = (await res.json()).reply.replace(/\*\*/g,'');
+      wait.remove();
+      addAIMessage(text);
+      aiChat = [...messages, {role:'assistant', text}];
+      document.getElementById('aiHandoff').style.display = '';
+    }
+  }catch(err){ problem = 'Sorry, I can\'t answer right now. Please try again'; }
+  if(problem){
+    wait.textContent = problem + ', or ask our team: ';
+    const a = document.createElement('a');
+    a.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent('Hi, I have a question: ' + question);
+    a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'WhatsApp 082 512 8556';
+    wait.appendChild(a);
+    input.value = question;
+  }
+  aiBusy = false;
+  send.disabled = false;
+}
+function handOffChat(){
+  const lines = aiChat.slice(-6).map(m=>(m.role==='user' ? '*Me:* ' : '*AI advisor:* ') + m.text.slice(0,400));
+  openWhatsApp(['Hi, I was chatting to your AI advisor and would like some help.', ...lines]);
+}
+document.getElementById('aiInput').addEventListener('keydown', e=>{
+  if(e.key==='Enter' && !e.shiftKey && !e.isComposing){ e.preventDefault(); askAI(e.target.value); }
+});
 
 /* ---------------- START ---------------- */
 restoreState();
