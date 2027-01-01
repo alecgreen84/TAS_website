@@ -377,27 +377,64 @@ footer.site li a:hover{color:var(--olive);}
 /* ---------- STORE ---------- */
 .store-wrap{display:grid;grid-template-columns:1fr 330px;gap:28px;padding:36px 28px 80px;align-items:start;}
 @media (max-width:980px){.store-wrap{grid-template-columns:1fr;}}
-.store-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px;}
-.filter-chip{
-  border:1.5px solid var(--line);background:var(--white);border-radius:999px;padding:7px 14px;font-size:.8rem;font-weight:600;
+.store-tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:20px;}
+.store-tools input[type=search]{flex:1 1 100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;font-family:inherit;font-size:1rem;background:var(--white);}
+.tool{display:flex;align-items:center;gap:7px;font-size:.84rem;font-weight:600;color:var(--ink-soft);}
+.tool select{font-family:inherit;font-size:.86rem;padding:9px 10px;border:1.5px solid var(--line);border-radius:9px;background:var(--white);max-width:170px;color:var(--ink);}
+.tool.check input{width:18px;height:18px;accent-color:var(--olive-dark);}
+.cat-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;margin-bottom:34px;}
+.cat-tile{display:flex;gap:12px;align-items:center;text-align:left;background:var(--white);border:1.5px solid var(--line);border-radius:13px;padding:12px;color:var(--ink);}
+.cat-tile:hover{border-color:var(--olive);background:var(--olive-light);}
+.cat-tile b{display:block;font-size:.88rem;line-height:1.25;}
+.cat-tile small{font-size:.76rem;color:var(--gray);}
+.cat-tile em{font-style:normal;font-weight:700;color:#5f6e22;}
+.prod-ic{width:42px;height:42px;border-radius:11px;background:var(--olive-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.prod-ic svg{width:24px;height:24px;stroke:var(--olive-dark);}
+.cat-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;}
+.cat-head:not(:empty){margin-bottom:16px;}
+.cat-head h2,.cat-sec h2{font-size:1.15rem;font-weight:700;}
+.link-btn{background:none;color:#5f6e22;font-weight:700;font-size:.88rem;text-decoration:underline;padding:8px 0;}
+.cat-sec{margin-bottom:32px;}
+.cat-sec-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;min-height:38px;}
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:14px;}
+.prod-card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;min-width:0;}
+.prod-top{display:flex;gap:12px;align-items:center;}
+.prod-top h4{font-size:.92rem;line-height:1.3;}
+.pdesc{font-size:.84rem;color:var(--gray);margin:10px 0;}
+.ptags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px;}
+.ptag{font-size:.72rem;font-weight:600;background:var(--cream);border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--ink-soft);}
+.ptag.warn{background:#fdf1de;border-color:#f0dca8;color:#7a530b;}
+.ptag.good{background:var(--olive-light);border-color:#d7e2b0;color:#5f6e22;}
+.prod-buy{margin-top:auto;}
+.prod-buy select{width:100%;font-family:inherit;font-size:.84rem;padding:9px;border:1.5px solid var(--line);border-radius:9px;background:var(--cream);margin-bottom:10px;color:var(--ink);}
+.prod-foot{display:flex;align-items:center;gap:10px;}
+.price{font-weight:700;font-size:1.05rem;}
+.in-list{flex:1;text-align:right;font-size:.76rem;font-weight:700;color:#5f6e22;}
+.add-btn{background:var(--ink);color:var(--white);border-radius:9px;padding:10px 18px;font-size:.86rem;font-weight:700;}
+.add-btn:hover{background:#3a3c38;}
+.no-result{text-align:center;padding:40px 20px;color:var(--gray);display:flex;flex-direction:column;gap:14px;align-items:center;}
+.hub-tip{background:#fdf1de;border:1px solid #f0dca8;border-radius:11px;padding:12px;font-size:.82rem;color:#5d4009;margin:8px 0;}
+.hub-tip b,.hub-tip span{display:block;}
+.hub-tip button{display:block;width:100%;text-align:left;margin-top:8px;background:var(--white);border:1px solid #e0c684;border-radius:8px;padding:9px 11px;font-size:.82rem;font-weight:700;color:#5d4009;}
+.cart-right{display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex-shrink:0;}
+.reseller-tag{display:inline-block;background:var(--olive-light);color:#5f6e22 !important;border:1px solid #d7e2b0;border-radius:8px;padding:5px 12px;font-size:.84rem;font-weight:700;margin-top:14px !important;}
+.list-bar{display:none;}
+.toast{position:fixed;left:50%;top:92px;transform:translate(-50%,-12px);width:max-content;background:var(--ink);color:var(--white);padding:11px 20px;border-radius:10px;font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.2s;z-index:160;max-width:90vw;}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+@media (max-width:980px){
+  .has-bar .list-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:140;background:var(--ink);color:var(--white);padding:11px 20px;justify-content:space-between;align-items:center;font-weight:600;font-size:.92rem;}
+  .list-bar button{background:var(--olive);color:var(--ink);border-radius:9px;padding:10px 16px;font-weight:700;font-size:.88rem;}
+  .has-bar .ai-fab{bottom:78px;}
+  .has-bar footer.site{padding-bottom:96px;}
+  .cart-side{position:static;scroll-margin-top:90px;}
 }
-.filter-chip.on{background:var(--olive);border-color:var(--olive);}
-.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
-@media (max-width:900px){.prod-grid{grid-template-columns:repeat(2,1fr);}}
-@media (max-width:600px){.prod-grid{grid-template-columns:1fr;}}
-.prod-card{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
-.prod-img{
-  height:120px;background:linear-gradient(135deg,var(--olive-light),#fff);display:flex;align-items:center;justify-content:center;
+@media (max-width:560px){
+  .cat-tiles{grid-template-columns:1fr 1fr;gap:8px;}
+  .cat-tile{flex-direction:column;align-items:flex-start;gap:8px;}
+  .tool{flex:1 1 calc(50% - 8px);flex-direction:column;align-items:stretch;gap:4px;}
+  .tool select{max-width:none;padding:11px 10px;}
+  .tool.check{flex-direction:row;align-items:center;flex-basis:100%;}
 }
-.prod-img svg{width:44px;height:44px;stroke:var(--olive-dark);}
-.prod-body{padding:16px;}
-.prod-body h4{font-size:.92rem;margin-bottom:4px;}
-.prod-body .tag{font-size:.72rem;color:var(--olive-dark);font-weight:700;text-transform:uppercase;letter-spacing:.04em;}
-.prod-body p.pdesc{font-size:.8rem;color:var(--gray);margin:8px 0 12px;}
-.prod-foot{display:flex;justify-content:space-between;align-items:center;}
-.price{font-weight:700;}
-.add-btn{background:var(--ink);color:var(--white);border-radius:8px;padding:7px 12px;font-size:.78rem;font-weight:700;}
-.add-btn.added{background:var(--olive-dark);}
 .cart-side{position:sticky;top:96px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px;}
 .cart-item{display:flex;justify-content:space-between;gap:8px;font-size:.83rem;border-bottom:1px dashed var(--line);padding:10px 0;}
 .cart-item .qty{display:flex;align-items:center;gap:8px;}
@@ -439,7 +476,7 @@ footer.site li a:hover{color:var(--olive);}
 .talk-box a{color:#5f6e22;font-weight:700;text-decoration:underline;}
 .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px;}
 @media (max-width:600px){.team-grid{grid-template-columns:1fr;}}
-@media (min-width:981px){.cart-side{max-height:calc(100vh - 112px);overflow-y:auto;display:flex;flex-direction:column;}.cart-side>*{flex-shrink:0;}#cartItems{flex:1 1 auto;min-height:140px;overflow-y:auto;padding-right:6px;}}
+@media (min-width:981px){.cart-side{max-height:calc(100vh - 112px);overflow-y:auto;display:flex;flex-direction:column;}.cart-side>*{flex-shrink:0;}#cartItems{flex:0 1 auto;min-height:0;overflow-y:auto;padding-right:6px;}#cartItems:not(:empty){min-height:140px;}}
 .view-switch{display:flex;gap:4px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:4px;margin-bottom:6px;}
 .view-switch button{flex:1;background:none;border-radius:7px;padding:9px 6px;font-size:.82rem;font-weight:600;color:var(--ink-soft);}
 .view-switch button[aria-pressed=true]{background:var(--ink);color:var(--white);}
@@ -581,6 +618,7 @@ footer.site li a:hover{color:var(--olive);}
           <div><strong>Free</strong>online plan builder</div>
           <div><strong>Free</strong>phone or video consultation</div>
           <div><strong>In writing</strong>every quote, upfront</div>
+          <div><strong>Sonoff</strong>authorised reseller</div>
         </div>
       </div>
       <div class="hero-visual">
@@ -776,7 +814,7 @@ footer.site li a:hover{color:var(--olive);}
             <button type="button" class="radio-chip" aria-pressed="false" data-platform="none">None yet</button>
           </div>
           <input type="text" id="platformOtherInput" aria-label="Which hub or brand?" placeholder="Which hub/brand? (optional, helps our team)">
-          <p class="platform-hint">We'll use this to suggest a hub on the products page — skip it if you're already set up.</p>
+          <p class="platform-hint">We'll use this to check whether you need a hub — skip it if you're not sure.</p>
         </div>
 
         <button class="btn btn-primary" style="margin-top:26px;" id="toStep2" disabled onclick="goStep2()">Continue to layout →</button>
@@ -923,26 +961,40 @@ footer.site li a:hover{color:var(--olive);}
       <p class="crumbs"><button onclick="showPage('home')">Home</button> / Products</p>
       <h1>Products</h1>
       <p id="storeIntro"></p>
+      <p class="reseller-tag">Authorised Sonoff reseller</p>
     </div>
   </div>
   <div class="wrap store-wrap">
     <div>
-      <div class="store-filters" id="storeFilters"></div>
-      <div class="prod-grid" id="prodGrid"></div>
+      <div class="store-tools" id="storeTools">
+        <input type="search" id="storeSearch" aria-label="Search products" placeholder="Search, for example geyser or gate" oninput="setFilter('q',this.value)">
+        <label class="tool">Adding to <select id="addRoom" onchange="setAddRoom(this.value)"></select></label>
+        <label class="tool">Connection <select id="storeConn" onchange="setFilter('conn',this.value)"><option value="">Any</option><option value="nohub">No hub needed</option><option value="zigbee">Zigbee</option></select></label>
+        <label class="tool">Sort <select id="storeSort" onchange="setFilter('sort',this.value)"><option value="">By category</option><option value="low">Lowest price</option><option value="high">Highest price</option></select></label>
+        <label class="tool check"><input type="checkbox" id="storePlug" onchange="setFilter('plug',this.checked)"> No electrician needed</label>
+      </div>
+      <div class="cat-tiles" id="catTiles"></div>
+      <div class="cat-head" id="catHead" aria-live="polite"></div>
+      <div id="prodGrid"></div>
+      <p class="quote-note" id="priceNote"></p>
     </div>
-    <aside class="cart-side">
+    <aside class="cart-side" id="cartSide">
       <h3 style="margin-bottom:14px;">Your Quote List <span class="plan-count-badge" id="cartCount">0</span></h3>
       <div class="view-switch" id="viewSwitch" role="group" aria-label="Group the list by">
         <button type="button" data-view="room" aria-pressed="true" onclick="setCartView('room')">By room or area</button>
         <button type="button" data-view="type" aria-pressed="false" onclick="setCartView('type')">By item type</button>
       </div>
+      <div class="hub-tip" id="hubTip" style="display:none;"></div>
       <div id="cartItems"></div>
-      <div class="cart-empty plan-empty" id="cartEmpty">Nothing here yet — add products from the list.</div>
+      <div class="cart-empty plan-empty" id="cartEmpty">Nothing here yet. Press Add on a product.</div>
+      <div class="cart-total" id="cartTotalRow"><span>Guide total</span><span id="cartTotal"></span></div>
       <button class="btn btn-primary" id="quoteBtn" style="width:100%;margin-top:14px;" onclick="requestQuote()">Request a Quote on WhatsApp</button>
       <button class="btn btn-ghost" style="width:100%;margin-top:10px;" onclick="showPage('consultation')">Not sure? Ask for a consultation instead</button>
-      <p class="quote-note">We confirm brands, stock and prices in a written quote. You don't pay anything here.</p>
+      <p class="quote-note">Products only. We confirm stock, delivery, installation and the final price in a written quote. You don't pay anything here.</p>
     </aside>
   </div>
+  <div class="list-bar" id="listBar"><span></span><button onclick="document.getElementById('cartSide').scrollIntoView()">View quote list</button></div>
+  <div class="toast" id="toast" role="status"></div>
 </main>
 
 <!-- ============== PAGE: ABOUT & CONTACT ============== -->
@@ -959,6 +1011,7 @@ footer.site li a:hover{color:var(--olive);}
       <span class="mt-tag">Our story</span>
       <h2 style="font-size:1.6rem;font-weight:800;">Started because too many "smart homes" weren't.</h2>
       <p style="color:var(--gray);margin-top:14px;">The Automation Station was founded to close the gap between flashy gadgets and automation that actually holds up — reliable, serviceable, and designed around how you actually use your space. We work across homes, gardens, small offices, garages and light industrial sites, and we built our website's free planning tools so anyone, technical or not, can walk in with a clear plan.</p>
+      <p style="color:var(--gray);margin-top:14px;">We are an authorised reseller of Sonoff smart home products.</p>
 
       <div class="value-list">
         <div class="value-item"><div class="vi-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><div><h4>Designed, not just installed</h4><p>Our team reviews every plan before it's quoted.</p></div></div>
@@ -1035,7 +1088,7 @@ footer.site li a:hover{color:var(--olive);}
     <h2>AI advisor</h2>
     <p>The AI advisor gives general information and can be wrong. It can't quote, agree to anything for us or replace advice from a qualified person. Don't rely on it for electrical or safety decisions.</p>
     <h2>Products and quotes</h2>
-    <p>You can't buy anything on this website. A quote list or enquiry is a request, not an order. There is an agreement between us only once you accept a written quote, and that quote sets out the price, items, work, warranty and payment terms.</p>
+    <p>Product prices are guide retail prices for the product alone, and can change. Delivery and installation are extra. You can't buy anything on this website. A quote list or enquiry is a request, not an order. There is an agreement between us only once you accept a written quote, and that quote sets out the price, items, work, warranty and payment terms.</p>
     <h2>On-site design visits</h2>
     <p>On-site visits are charged from R950. We confirm the exact fee before you book. If you go ahead with the project within 60 days of the visit, we credit the fee to your project. The full terms are confirmed in writing when you book.</p>
     <h2>Using the site</h2>
@@ -1052,7 +1105,7 @@ footer.site li a:hover{color:var(--olive);}
   <div class="wrap footer-grid">
     <div>
       <div class="logo-word" style="color:white;">THE AUTOMATION<span class="station" style="color:var(--olive);">STATION</span></div>
-      <p style="margin-top:14px;font-size:.85rem;max-width:280px;">Smart homes. Professionally engineered. Automation for homes, gardens, offices, garages and light industrial sites.</p>
+      <p style="margin-top:14px;font-size:.85rem;max-width:280px;">Smart homes. Professionally engineered. Automation for homes, gardens, offices, garages and light industrial sites. Authorised Sonoff reseller.</p>
     </div>
     <div><h5>Explore</h5><ul>
       <li><a href="#/home">Home</a></li>
@@ -1109,6 +1162,7 @@ footer.site li a:hover{color:var(--olive);}
   <div id="drawerOptions"></div>
 </div>
 
+<script src="products.js"></script>
 <script>
 /* ---------------- NAVIGATION ---------------- */
 // each page has its own address (#/store), so Back, refresh and shared links work
@@ -1136,6 +1190,7 @@ function renderPage(id){
   toggleMenu(false);
   closeDrawer();
   window.scrollTo({top:0,behavior:'instant'});
+  document.body.classList.remove('has-bar');
   if(id==='store') renderStore();
   if(id==='consultation'){ showConsultForm(); refreshConsultSummary(); }
 }
@@ -1167,21 +1222,21 @@ let restoring = true;
 function saveState(){
   if(restoring) return;
   try{
-    sessionStorage.setItem('tas-plan-2', JSON.stringify({
-      selectedTypes, activeSpace, plan, platformPref, platformOther, cart, cartRemoved, cartSig, cartView,
+    sessionStorage.setItem('tas-plan-3', JSON.stringify({
+      selectedTypes, activeSpace, plan, platformPref, platformOther, cart, cartRemoved, cartSig, cartView, addZone, storeCat,
       step: document.getElementById('step2').classList.contains('active') ? 2 : 1
     }));
   }catch(err){ /* storage blocked: the site still works, it just forgets on refresh */ }
 }
 function restoreState(){
   try{
-    const s = JSON.parse(sessionStorage.getItem('tas-plan-2') || 'null');
+    const s = JSON.parse(sessionStorage.getItem('tas-plan-3') || 'null');
     if(s){
       selectedTypes = s.selectedTypes.filter(t=>PLANS[t]);
       plan = s.plan.filter(p=>selectedTypes.includes(p.space));
       activeSpace = selectedTypes.includes(s.activeSpace) ? s.activeSpace : null;
       platformPref = s.platformPref; platformOther = s.platformOther || '';
-      cart = s.cart.filter(c=>PRODUCTS.some(p=>p.id===c.id)); cartRemoved = s.cartRemoved; cartSig = s.cartSig; cartView = s.cartView==='type' ? 'type' : 'room';
+      cart = s.cart.filter(c=>SKUS[c.id]); addZone = s.addZone || ''; storeCat = CATEGORIES.some(c=>c.id===s.storeCat) ? s.storeCat : ''; cartRemoved = s.cartRemoved; cartSig = s.cartSig; cartView = s.cartView==='type' ? 'type' : 'room';
       document.querySelectorAll('#platformRow .radio-chip').forEach(c=>{
         const on = c.dataset.platform===platformPref;
         c.classList.toggle('on', on); c.setAttribute('aria-pressed', on);
@@ -1654,9 +1709,11 @@ function startOver(){
   platformPref = null;
   platformOther = '';
   cart = [];
-  storeFilterTag = 'all';
+  PRODUCTS.forEach(p=>{ delete p.sel; });
   cartRemoved = [];
   cartSig = '';
+  addZone = '';
+  storeCat = '';
   document.querySelectorAll('#platformRow .radio-chip').forEach(c=>{ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
   const hubInput = document.getElementById('platformOtherInput');
   hubInput.value = '';
@@ -1755,29 +1812,26 @@ function submitQuick(e){
 }
 
 /* ---------------- STORE ---------------- */
-const PRODUCTS = [
-  {id:'p1', name:'Smart LED Bulb 4-Pack', tag:'lighting', desc:'Dimmable, app + voice control.'},
-  {id:'p2', name:'Scene Wall Switch', tag:'lighting', desc:'Retrofit switch with scene presets.'},
-  {id:'p3', name:'HD Outdoor Camera', tag:'security', desc:'Night vision, motion alerts.'},
-  {id:'p4', name:'Video Doorbell', tag:'security', desc:'See and speak to visitors remotely.'},
-  {id:'p5', name:'Smart Door Lock', tag:'locks', desc:'PIN, app and key fob entry.'},
-  {id:'p6', name:'Gate Motor Controller', tag:'locks', desc:'Remote + app-controlled gate motor.'},
-  {id:'p7', name:'Smart Thermostat', tag:'climate', desc:'Learns your schedule, saves energy.'},
-  {id:'p8', name:'AC Smart Controller', tag:'climate', desc:'Retrofits most AC/split units.'},
-  {id:'p9', name:'Irrigation Controller (8-zone)', tag:'irrigation', desc:'Weather-aware watering schedules.'},
-  {id:'p10', name:'Soil Moisture Sensor', tag:'irrigation', desc:'Waters only when needed.'},
-  {id:'p11', name:'Motorised Blind Kit', tag:'blinds', desc:'Fits most existing blinds.'},
-  {id:'p12', name:'Universal Smart Hub + Voice Assistant', tag:'voice', desc:'Central control for your whole plan, works with most brands.'},
-  {id:'p13', name:'Energy Monitoring Plug', tag:'energy', desc:'Per-device usage tracking.'},
-  {id:'p14', name:'Whole-home Energy Monitor', tag:'energy', desc:'Real-time household consumption.'},
-  {id:'p15', name:'Apple HomeKit Hub (Bridge)', tag:'voice', desc:'Native Apple Home &amp; Siri control.'},
-  {id:'p16', name:'Google Nest Hub', tag:'voice', desc:'Native Google Home &amp; Assistant control.'},
-];
-let cart = [];        // {id, zone, qty, auto} — one line for each product in each room
+// products, categories and drawings come from products.js
+let cart = [];        // {id, zone, qty, auto} — id is the SKU; one line for each product in each room
                       // zone: a room such as 'house-bed2', 'all' (serves the whole property) or '' (no room chosen)
                       // auto: added from the plan, and not changed by the visitor
-let cartRemoved = []; // suggestions the visitor took out ('p1|house-bed2'), so they don't come back
+let cartRemoved = []; // suggestions the visitor took out ('S60|house-bed2'), so they don't come back
 let cartView = 'room'; // how the list is grouped: 'room' or 'type'
+let cartSig = '';     // the plan that the suggestions were made from
+let addZone = '';     // the room that new items go to
+let storeCat = '';    // the open category, '' for the overview
+const storeFilter = {q:'', conn:'', sort:'', plug:false};
+
+const SKUS = {}; // SKU -> {p: product, label, price}
+PRODUCTS.forEach(p=>p.options.forEach(([sku,label,price])=>{ SKUS[sku] = {p, label, price}; }));
+const esc = t => String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const rand = n => 'R' + String(n).replace(/\B(?=(\d{3})+$)/g,'\u00a0');
+const skuName = sku => SKUS[sku].p.name + (SKUS[sku].label ? ', ' + SKUS[sku].label : '');
+const iconSvg = ic => `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${PRODUCT_ICONS[ic]}"/></svg>`;
+const CONN = {wifi:'Wi-Fi', zigbee:'Zigbee', bluetooth:'Bluetooth', rf:'RF', wired:'Plug-in'};
+const needsHub = p => p.conn==='zigbee' && !p.hub && p.ic!=='usb';
+
 const lineKey = c => c.id+'|'+c.zone;
 function zoneLabel(zone){
   if(zone==='all') return 'Whole property';
@@ -1785,25 +1839,29 @@ function zoneLabel(zone){
   const space = zone.split('-')[0];
   return SPACE_LABELS[space]+' · '+PLANS[space].zones.find(z=>space+'-'+z.id===zone).name;
 }
-let cartSig = '';     // the plan that the suggestions were made from
-let storeFilterTag = 'all';
 
-function recommendedHub(){
-  return {apple:'p15', android:'p16', unsure:'p12', none:'p12'}[platformPref] || null;
-}
-// which product suits an automation in a given room
+/* ---- suggestions from the plan ---- */
+// the product that suits an automation in a given room, or null if we quote it separately
 function productFor(item){
   const z = item.zoneId;
+  const outside = /^garden-(?!shed)|-(entry|drive|driveway|parking|perimeter|loading)$/.test(z);
   const gate = /-(garage|bay|drive|driveway|parking|perimeter|loading)$/.test(z);
   switch(item.optId){
-    case 'locks': return gate ? 'p6' : 'p5';
-    case 'security': return /-(entry|reception)$/.test(z) ? 'p4' : 'p3';
-    case 'energy': return /-(utility|server|energy)$/.test(z) ? 'p14' : 'p13';
-    case 'voice': return platformPref==='hub' ? null : (recommendedHub() || 'p12');
-    default: return (PRODUCTS.find(p=>p.tag===item.optId)||{}).id || null;
+    case 'lighting': return outside ? 'MINIR4-M' : 'M5-1CH-W-M';
+    case 'security': return outside ? 'CAM-B1P' : 'CAM-PT2';
+    case 'locks': return gate ? 'MINI-D' : null;
+    case 'climate': return 'RM4MINI';
+    case 'irrigation': return 'SWV-ZNE';
+    case 'energy': return /-(utility|server|energy)$/.test(z) ? 'POW-CT' : 'S60';
+    case 'voice': return platformPref==='hub' ? null : 'Bridge-M';
+    default: return null; // blinds are made to measure
   }
 }
-const ONE_PER_PROPERTY = ['p9','p12','p14','p15','p16']; // controllers and hubs serve many rooms
+const SEPARATE = {locks:'Smart door lock', blinds:'Motorised blinds'};
+// parts of the plan that are not in the shop
+function separateItems(){
+  return plan.filter(p=>SEPARATE[p.optId] && !productFor(p)).map(p=>({name:SEPARATE[p.optId], zone:p.zoneId}));
+}
 // bring the suggestions in line with the plan whenever the plan has changed; the visitor's own changes stay
 function syncCartWithPlan(){
   const sig = JSON.stringify([plan.map(p=>p.zoneId+p.optId), platformPref]);
@@ -1811,11 +1869,12 @@ function syncCartWithPlan(){
   cartSig = sig;
   const want = [];
   const add = (id, zone) => { if(id && !want.some(w=>w.id===id && w.zone===zone)) want.push({id, zone, qty:1, auto:true}); };
-  plan.forEach(p=>{ const id = productFor(p); add(id, ONE_PER_PROPERTY.includes(id) ? 'all' : p.zoneId); });
-  if(plan.length) add(recommendedHub(), 'all');
+  plan.forEach(p=>{ const id = productFor(p); if(id && !(SKUS[id].p.hub && cart.some(c=>!c.auto && SKUS[c.id].p.hub))) add(id, SKUS[id].p.all ? 'all' : p.zoneId); });
   cart = cart.filter(c=>!c.auto);
   // a line for a room in a space the visitor has dropped loses its room, not its place in the list
-  cart.forEach(c=>{ if(c.zone && c.zone!=='all' && !selectedTypes.includes(c.zone.split('-')[0])) c.zone = ''; });
+  const gone = z => z && z!=='all' && selectedTypes.length && !selectedTypes.includes(z.split('-')[0]);
+  cart.forEach(c=>{ if(gone(c.zone)) c.zone = ''; });
+  if(gone(addZone)) addZone = '';
   mergeLines();
   want.forEach(w=>{ if(!cartRemoved.includes(lineKey(w)) && !cart.some(c=>lineKey(c)===lineKey(w))) cart.push(w); });
 }
@@ -1826,62 +1885,137 @@ function mergeLines(){
   cart = out;
 }
 
+/* ---- product pages ---- */
 function renderStore(){
   syncCartWithPlan();
-  const usedTags = [...new Set(plan.map(p=>p.optId))];
   document.getElementById('storeIntro').textContent = plan.length>0
-    ? 'We\'ve started a quote list from your plan: ' + [...new Set(plan.map(p=>p.optName))].join(', ') + '. Change anything you like, then ask us for a quote.'
-    : 'Pick what you\'re interested in and ask us for a quote — or build a plan first and we\'ll suggest products for it.';
-
-  // filters
-  const filters = document.getElementById('storeFilters');
-  filters.innerHTML = '';
-  ['all', ...new Set(PRODUCTS.map(p=>p.tag))].forEach(t=>{
-    const chip = document.createElement('button');
-    chip.className = 'filter-chip' + (storeFilterTag===t?' on':'');
-    chip.setAttribute('aria-pressed', storeFilterTag===t);
-    chip.textContent = t==='all' ? 'All' : OPTIONS.find(o=>o.id===t)?.name || t;
-    chip.onclick = ()=>{ storeFilterTag = t; renderStore(); };
-    filters.appendChild(chip);
-  });
-
-  // product grid — matched products first
-  const grid = document.getElementById('prodGrid');
-  grid.innerHTML = '';
-  let list = PRODUCTS.filter(p=> storeFilterTag==='all' ? true : p.tag===storeFilterTag);
-  list = [...list].sort((a,b)=> (usedTags.includes(b.tag)?1:0) - (usedTags.includes(a.tag)?1:0));
-  list.forEach(p=>{
-    const inCart = cart.some(c=>c.id===p.id);
-    const opt = OPTIONS.find(o=>o.id===p.tag);
-    const card = document.createElement('div');
-    card.className = 'prod-card';
-    card.innerHTML = `<div class="prod-img"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="${opt?.icon||''}"/></svg></div>
-      <div class="prod-body">
-        <span class="tag">${plan.length && p.id===recommendedHub() ? 'Suggested for your setup' : (usedTags.includes(p.tag)?'Matches your plan':opt?.name||p.tag)}</span>
-        <h4>${p.name}</h4>
-        <p class="pdesc">${p.desc}</p>
-        <div class="prod-foot">
-          <span class="ask-price">Price on quote</span>
-          <button class="add-btn ${inCart?'added':''}" aria-label="${inCart?'Remove':'Add'} ${p.name}" onclick="toggleCart('${p.id}')">${inCart?'Added ✓':'Add to quote'}</button>
-        </div>
-      </div>`;
-    grid.appendChild(card);
-  });
-
+    ? 'We\'ve started a quote list from your plan. Add, swap or remove anything, then ask us for a quote.'
+    : 'Choose a category or search, add what you like, and ask us for a quote.';
+  document.getElementById('priceNote').textContent = 'Retail prices checked on '+PRICES_CHECKED+'. Delivery and installation are quoted separately.';
+  const room = document.getElementById('addRoom');
+  room.innerHTML = roomOptions(addZone, 'No room yet');
+  renderProducts();
   renderCart();
 }
+// how well a product matches the search: every word must start a word in its text; matches in the name count most
+function score(p, words){
+  const split = t => t.toLowerCase().split(/[^a-z0-9.-]+/).filter(Boolean);
+  const name = split(p.name), rest = split([p.desc, p.kw, p.note, CONN[p.conn], CATEGORIES.find(c=>c.id===p.cat).name, ...p.options.flat()].join(' '));
+  let total = 0;
+  for(const word of words){
+    const forms = word.length>3 && word.endsWith('s') ? [word, word.slice(0,-1)] : [word];
+    const hit = list => forms.some(f=>list.includes(f)) ? 2 : forms.some(f=>list.some(t=>t.startsWith(f))) ? 1 : 0;
+    const n = hit(name)*3 || hit(rest);
+    if(!n) return 0;
+    total += n;
+  }
+  return total;
+}
+function filtered(){
+  const words = storeFilter.q.toLowerCase().split(/\s+/).filter(Boolean);
+  let list = PRODUCTS.filter(p=>{
+    if(storeCat && !words.length && p.cat!==storeCat) return false;
+    if(storeFilter.conn==='nohub' && needsHub(p)) return false;
+    if(storeFilter.conn==='zigbee' && p.conn!=='zigbee') return false;
+    if(storeFilter.plug && p.fit) return false;
+    return !words.length || score(p, words)>0;
+  });
+  if(words.length) list = list.map(p=>[score(p, words), p]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]); // best match first
+  const from = p => Math.min(...p.options.map(o=>o[2]));
+  if(storeFilter.sort==='low') list = [...list].sort((a,b)=>from(a)-from(b));
+  if(storeFilter.sort==='high') list = [...list].sort((a,b)=>from(b)-from(a));
+  return list;
+}
+function cardHtml(p){
+  const sel = p.sel || p.options[0][0];
+  const n = cart.filter(c=>SKUS[c.id].p===p).reduce((s,c)=>s+c.qty,0);
+  const tags = [CONN[p.conn] && `<span class="ptag">${CONN[p.conn]}</span>`, needsHub(p) && '<span class="ptag warn">Needs a hub</span>', p.hub && '<span class="ptag good">Zigbee hub</span>',
+    p.fit && '<span class="ptag">Electrician fits it</span>', p.note && `<span class="ptag">${p.note}</span>`].filter(Boolean).join('');
+  return `<article class="prod-card" data-pid="${p.id}">
+    <div class="prod-top"><div class="prod-ic">${iconSvg(p.ic)}</div><h4>${esc(p.name)}</h4></div>
+    <p class="pdesc">${esc(p.desc)}</p>
+    <div class="ptags">${tags}</div>
+    <div class="prod-buy">
+      ${p.options.length>1 ? `<select aria-label="Option for ${esc(p.name)}" onchange="pickOption('${p.id}',this.value)">${p.options.map(o=>`<option value="${o[0]}"${o[0]===sel?' selected':''}>${esc(o[1])} · ${rand(o[2])}</option>`).join('')}</select>` : ''}
+      <div class="prod-foot"><span class="price">${rand(SKUS[sel].price)}</span>
+        <span class="in-list">${n ? n+' in list' : ''}</span>
+        <button class="add-btn" aria-label="Add ${esc(p.name)} to the quote list" onclick="addItem('${p.id}')">Add</button></div>
+    </div></article>`;
+}
+function renderProducts(){
+  const grid = document.getElementById('prodGrid'), tiles = document.getElementById('catTiles'), head = document.getElementById('catHead');
+  const searching = !!storeFilter.q.trim(), list = filtered();
+  const usedOpts = [...new Set(plan.map(p=>p.optId))];
+  tiles.style.display = storeCat || searching ? 'none' : '';
+  tiles.innerHTML = CATEGORIES.map(c=>{
+    const n = PRODUCTS.filter(p=>p.cat===c.id).length, mine = c.plan.some(o=>usedOpts.includes(o));
+    return `<button class="cat-tile" onclick="openCategory('${c.id}')"><span class="prod-ic">${iconSvg(c.ic)}</span><span><b>${esc(c.name)}</b><small>${mine ? '<em>In your plan</em>' : esc(c.hint)}</small></span></button>`;
+  }).join('');
+  const cat = CATEGORIES.find(c=>c.id===storeCat);
+  head.innerHTML = searching ? `<h2>${list.length} result${list.length===1?'':'s'} for “${esc(storeFilter.q.trim())}”</h2><button class="link-btn" onclick="clearSearch()">Clear search</button>`
+    : cat ? `<button class="link-btn" onclick="openCategory('')">← All categories</button><h2>${esc(cat.name)}</h2>` : '';
+  if(!list.length){
+    grid.innerHTML = `<div class="no-result"><p>Nothing matches. Try another word or remove a filter.</p><button class="btn btn-ghost" onclick="resetFilters()">Show everything</button></div>`;
+    return;
+  }
+  if(searching || cat || storeFilter.sort){ grid.innerHTML = `<div class="prod-grid">${list.map(cardHtml).join('')}</div>`; return; }
+  // overview: a few products from each category
+  grid.innerHTML = CATEGORIES.map(c=>{
+    const items = list.filter(p=>p.cat===c.id);
+    if(!items.length) return '';
+    return `<section class="cat-sec"><div class="cat-sec-head"><h2>${esc(c.name)}</h2>${items.length>3 ? `<button class="link-btn" onclick="openCategory('${c.id}')">See all ${items.length}</button>` : ''}</div>
+      <div class="prod-grid">${items.slice(0,3).map(cardHtml).join('')}</div></section>`;
+  }).join('');
+}
+function openCategory(id){
+  storeCat = id;
+  storeFilter.q = '';
+  document.getElementById('storeSearch').value = '';
+  renderProducts();
+  saveState();
+  const top = document.getElementById('storeTools').getBoundingClientRect().top + scrollY - 90;
+  if(scrollY > top) window.scrollTo({top, behavior:'instant'});
+  const focus = document.querySelector(id ? '#catHead .link-btn' : '#catTiles button');
+  if(focus) focus.focus({preventScroll:true});
+}
+function setFilter(key, value){ storeFilter[key] = value; renderProducts(); }
+function clearSearch(){ storeFilter.q = ''; document.getElementById('storeSearch').value = ''; renderProducts(); document.getElementById('storeSearch').focus(); }
+function resetFilters(){
+  Object.assign(storeFilter, {q:'', conn:'', sort:'', plug:false});
+  ['storeSearch','storeConn','storeSort'].forEach(i=>{ document.getElementById(i).value = ''; });
+  document.getElementById('storePlug').checked = false;
+  storeCat = '';
+  renderProducts();
+}
+function pickOption(pid, sku){
+  PRODUCTS.find(p=>p.id===pid).sel = sku;
+  document.querySelectorAll(`[data-pid="${pid}"]`).forEach(card=>{ card.querySelector('.price').textContent = rand(SKUS[sku].price); card.querySelector('select').value = sku; });
+}
+function addItem(pid){
+  const p = PRODUCTS.find(x=>x.id===pid);
+  addSku(p.sel || p.options[0][0]);
+}
+function addSku(sku){
+  const zone = SKUS[sku].p.all ? 'all' : addZone;
+  const line = cart.find(c=>c.id===sku && c.zone===zone);
+  if(line){ line.qty++; line.auto = false; } else cart.push({id:sku, zone, qty:1, auto:false});
+  cartRemoved = cartRemoved.filter(k=>k!==sku+'|'+zone);
+  renderCart();
+  toast('Added to '+(zone ? zoneLabel(zone) : 'your quote list'));
+}
+let toastTimer;
+function toast(text){
+  const t = document.getElementById('toast');
+  t.textContent = text;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove('show'), 1800);
+}
+
+/* ---- quote list ---- */
 function removeLine(c){
   cart = cart.filter(x=>x!==c);
   if(!cartRemoved.includes(lineKey(c))) cartRemoved.push(lineKey(c));
-}
-function toggleCart(id){
-  const lines = cart.filter(c=>c.id===id);
-  if(lines.length) lines.forEach(removeLine);
-  else {
-    const zone = ONE_PER_PROPERTY.includes(id) ? 'all' : '';
-    cart.push({id, zone, qty:1, auto:false});
-  }
-  renderStore();
 }
 function changeQty(key, delta){
   const c = cart.find(x=>lineKey(x)===key);
@@ -1889,7 +2023,9 @@ function changeQty(key, delta){
   c.qty += delta;
   c.auto = false;
   if(c.qty<=0) removeLine(c);
-  renderStore();
+  renderCart();
+  const again = [...document.querySelectorAll('#cartItems .qty button')].find(b=>b.dataset.k===key+delta);
+  if(again) again.focus({preventScroll:true});
 }
 function setLineRoom(key, zone){
   const c = cart.find(x=>lineKey(x)===key);
@@ -1897,16 +2033,16 @@ function setLineRoom(key, zone){
   c.zone = zone;
   c.auto = false;
   mergeLines();
-  renderStore();
+  renderCart();
 }
 function setCartView(view){ cartView = view; renderCart(); }
+function setAddRoom(zone){ addZone = zone; saveState(); }
 
-// the list in groups, in the order of the floor plans or of the item types
+// the list in groups, in the order of the floor plans or of the categories
 function cartGroups(){
-  const name = c => PRODUCTS.find(p=>p.id===c.id).name;
   const groups = [];
   if(cartView==='type'){
-    OPTIONS.forEach(o=>groups.push({title:o.name, lines:cart.filter(c=>PRODUCTS.find(p=>p.id===c.id).tag===o.id).sort((a,b)=>name(a).localeCompare(name(b)))}));
+    CATEGORIES.forEach(k=>groups.push({title:k.name, lines:cart.filter(c=>SKUS[c.id].p.cat===k.id).sort((a,b)=>skuName(a.id).localeCompare(skuName(b.id)))}));
   } else {
     const zones = ['all'];
     Object.keys(SPACE_LABELS).forEach(t=>PLANS[t].zones.forEach(z=>zones.push(t+'-'+z.id)));
@@ -1915,51 +2051,84 @@ function cartGroups(){
   }
   return groups.filter(g=>g.lines.length);
 }
-function roomChoices(c){
-  // rooms in the spaces the visitor is planning, or in every space if they haven't picked any
+// rooms in the spaces the visitor is planning, or in every space if they haven't picked any
+function roomOptions(current, none){
   const spaces = selectedTypes.length ? selectedTypes : Object.keys(SPACE_LABELS);
-  const opt = (v, t) => `<option value="${v}"${v===c.zone?' selected':''}>${t.replace(/&/g,'&amp;')}</option>`;
-  return opt('', 'Choose a room') + opt('all', 'Whole property') + spaces.map(t=>
+  const opt = (v, t) => `<option value="${v}"${v===current?' selected':''}>${esc(t)}</option>`;
+  return opt('', none) + opt('all', 'Whole property') + spaces.map(t=>
     `<optgroup label="${SPACE_LABELS[t]}">${PLANS[t].zones.map(z=>opt(t+'-'+z.id, z.name)).join('')}</optgroup>`).join('');
 }
+const cartTotal = () => cart.reduce((s,c)=>s+SKUS[c.id].price*c.qty,0);
 function renderCart(){
   const wrap = document.getElementById('cartItems');
-  document.getElementById('cartCount').textContent = cart.reduce((s,c)=>s+c.qty,0);
-  document.getElementById('cartEmpty').style.display = cart.length ? 'none' : 'block';
+  const count = cart.reduce((s,c)=>s+c.qty,0), extra = separateItems(), any = cart.length || extra.length;
+  document.getElementById('cartCount').textContent = count;
+  document.getElementById('cartEmpty').style.display = any ? 'none' : 'block';
   document.getElementById('viewSwitch').style.display = cart.length ? '' : 'none';
   document.querySelectorAll('#viewSwitch button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.view===cartView));
-  document.getElementById('quoteBtn').disabled = cart.length===0;
+  document.getElementById('quoteBtn').disabled = !any;
+  document.getElementById('cartTotalRow').style.display = cart.length ? '' : 'none';
+  document.getElementById('cartTotal').textContent = rand(cartTotal());
+  // Zigbee devices do nothing without a hub, so say so and offer one
+  const hubless = cart.some(c=>needsHub(SKUS[c.id].p)) && !cart.some(c=>SKUS[c.id].p.hub) && platformPref!=='hub';
+  const tip = document.getElementById('hubTip');
+  tip.style.display = hubless ? '' : 'none';
+  tip.innerHTML = hubless ? `<b>Your Zigbee items need a hub.</b><span>One hub serves the whole property. Skip this if you already have one.</span>
+    <button onclick="addSku('ZB-BRIDGE-P')">Add Bridge Pro, ${rand(SKUS['ZB-BRIDGE-P'].price)}</button>
+    <button onclick="addSku('Bridge-M')">Add Bridge Max for Apple, Alexa and Google, ${rand(SKUS['Bridge-M'].price)}</button>` : '';
   wrap.innerHTML = '';
   cartGroups().forEach(g=>{
     const head = document.createElement('h4');
     head.className = 'cart-group';
-    head.innerHTML = `<span>${g.title.replace(/&/g,'&amp;')}</span><span>${g.lines.reduce((s,c)=>s+c.qty,0)}</span>`;
+    head.innerHTML = `<span>${esc(g.title)}</span><span>${rand(g.lines.reduce((s,c)=>s+c.qty*SKUS[c.id].price,0))}</span>`;
     wrap.appendChild(head);
     g.lines.forEach(c=>{
-      const p = PRODUCTS.find(pr=>pr.id===c.id), key = lineKey(c), where = zoneLabel(c.zone).replace(/&/g,'&amp;');
+      const s = SKUS[c.id], key = lineKey(c), where = esc(zoneLabel(c.zone)), name = esc(skuName(c.id));
       // lines from the plan already have their room; lines the visitor added can be given one
-      const room = c.auto || ONE_PER_PROPERTY.includes(c.id) || plan.some(x=>x.zoneId===c.zone && productFor(x)===c.id)
-        ? (cartView==='type' ? `<span class="where">${where}</span>` : '')
-        : `<select aria-label="Room for ${p.name}" onchange="setLineRoom('${key}',this.value)">${roomChoices(c)}</select>`;
+      const fixed = c.auto || s.p.all || plan.some(x=>x.zoneId===c.zone && productFor(x)===c.id);
+      const room = fixed ? (cartView==='type' ? `<span class="where">${where}</span>` : '')
+        : `<select aria-label="Room for ${name}" onchange="setLineRoom('${key}',this.value)">${roomOptions(c.zone, 'Choose a room')}</select>`;
       const row = document.createElement('div');
       row.className = 'cart-item';
-      row.innerHTML = `<span>${p.name}${room}</span>
-        <span class="qty">
-          <button aria-label="One less ${p.name}, ${where}" onclick="changeQty('${key}',-1)">−</button>${c.qty}<button aria-label="One more ${p.name}, ${where}" onclick="changeQty('${key}',1)">+</button>
-        </span>`;
+      row.innerHTML = `<span>${esc(s.p.name)}${s.label ? `<span class="where">${esc(s.label)}</span>` : ''}${room}</span>
+        <span class="cart-right"><span class="qty">
+          <button data-k="${key}-1" aria-label="One less ${name}, ${where}" onclick="changeQty('${key}',-1)">−</button>${c.qty}<button data-k="${key}1" aria-label="One more ${name}, ${where}" onclick="changeQty('${key}',1)">+</button>
+        </span><b>${rand(s.price*c.qty)}</b></span>`;
       wrap.appendChild(row);
     });
   });
+  if(extra.length){
+    const head = document.createElement('h4');
+    head.className = 'cart-group';
+    head.innerHTML = '<span>From your plan, quoted separately</span>';
+    wrap.appendChild(head);
+    extra.forEach(x=>{
+      const row = document.createElement('div');
+      row.className = 'cart-item';
+      row.innerHTML = `<span>${x.name}<span class="where">${esc(zoneLabel(x.zone))}</span></span>`;
+      wrap.appendChild(row);
+    });
+  }
+  // counts on the cards, and the bar at the bottom of a phone
+  document.querySelectorAll('.prod-card').forEach(card=>{
+    const n = cart.filter(c=>SKUS[c.id].p.id===card.dataset.pid).reduce((s,c)=>s+c.qty,0);
+    card.querySelector('.in-list').textContent = n ? n+' in list' : '';
+  });
+  document.getElementById('listBar').querySelector('span').textContent = count+' item'+(count===1?'':'s')+' · '+rand(cartTotal());
+  document.body.classList.toggle('has-bar', count>0 && document.getElementById('page-store').classList.contains('visible'));
   saveState();
 }
 function requestQuote(){
-  if(!cart.length) return;
+  const extra = separateItems();
+  if(!cart.length && !extra.length) return;
   const lines = [];
   cartGroups().forEach(g=>{
     lines.push('\n*'+g.title+'*');
-    g.lines.forEach(c=>lines.push('• '+c.qty+' × '+PRODUCTS.find(p=>p.id===c.id).name+(cartView==='type' ? ' ('+zoneLabel(c.zone)+')' : '')));
+    g.lines.forEach(c=>lines.push('• '+c.qty+' × '+skuName(c.id)+' ['+c.id+']'+(cartView==='type' ? ' ('+zoneLabel(c.zone)+')' : '')+', '+rand(SKUS[c.id].price*c.qty)));
   });
-  const hub = platformPref ? '\nPlatform: '+PLATFORM_LABELS[platformPref]+(platformPref==='hub' && platformOther ? ' ('+platformOther+')' : '') : '';
+  if(extra.length){ lines.push('\n*Quote separately*'); extra.forEach(x=>lines.push('• '+x.name+' ('+zoneLabel(x.zone)+')')); }
+  if(cart.length) lines.push('\nGuide total: '+rand(cartTotal())+', products only');
+  const hub = platformPref ? 'Platform: '+PLATFORM_LABELS[platformPref]+(platformPref==='hub' && platformOther ? ' ('+platformOther+')' : '') : '';
   openWhatsApp(['Hi, please quote me for:', ...lines, hub]);
 }
 
